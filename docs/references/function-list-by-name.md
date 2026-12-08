@@ -15,15 +15,15 @@ ACOSH                    | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpread
 ACOT                     | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig\Cotangent::acot
 ACOTH                    | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig\Cotangent::acoth
 ADDRESS                  | CATEGORY_LOOKUP_AND_REFERENCE  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Address::cell
-AGGREGATE                | CATEGORY_MATH_AND_TRIG         | **Not yet Implemented**
+AGGREGATE                | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 AMORDEGRC                | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\Amortization::AMORDEGRC
 AMORLINC                 | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\Amortization::AMORLINC
 ANCHORARRAY              | CATEGORY_MICROSOFT_INTERNAL    | \PhpOffice\PhpSpreadsheet\Calculation\Internal\ExcelArrayPseudoFunctions::anchorArray
 AND                      | CATEGORY_LOGICAL               | \PhpOffice\PhpSpreadsheet\Calculation\Logical\Operations::logicalAnd
 ARABIC                   | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Arabic::evaluate
-AREAS                    | CATEGORY_LOOKUP_AND_REFERENCE  | **Not yet Implemented**
+AREAS                    | CATEGORY_LOOKUP_AND_REFERENCE  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 ARRAYTOTEXT              | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Text::fromArray
-ASC                      | CATEGORY_TEXT_AND_DATA         | **Not yet Implemented**
+ASC                      | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 ASIN                     | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig\Sine::asin
 ASINH                    | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig\Sine::asinh
 ATAN                     | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig\Tangent::atan
@@ -39,13 +39,13 @@ AVERAGEIFS               | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpread
 
 Excel Function           | Category                       | PhpSpreadsheet Function
 -------------------------|--------------------------------|--------------------------------------
-BAHTTEXT                 | CATEGORY_TEXT_AND_DATA         | **Not yet Implemented**
+BAHTTEXT                 | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 BASE                     | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Base::evaluate
 BESSELI                  | CATEGORY_ENGINEERING           | \PhpOffice\PhpSpreadsheet\Calculation\Engineering\BesselI::BESSELI
 BESSELJ                  | CATEGORY_ENGINEERING           | \PhpOffice\PhpSpreadsheet\Calculation\Engineering\BesselJ::BESSELJ
 BESSELK                  | CATEGORY_ENGINEERING           | \PhpOffice\PhpSpreadsheet\Calculation\Engineering\BesselK::BESSELK
 BESSELY                  | CATEGORY_ENGINEERING           | \PhpOffice\PhpSpreadsheet\Calculation\Engineering\BesselY::BESSELY
-BETA.DIST                | CATEGORY_STATISTICAL           | **Not yet Implemented**
+BETA.DIST                | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 BETA.INV                 | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Beta::inverse
 BETADIST                 | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Beta::distribution
 BETAINV                  | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Beta::inverse
@@ -61,8 +61,8 @@ BITLSHIFT                | CATEGORY_ENGINEERING           | \PhpOffice\PhpSpread
 BITOR                    | CATEGORY_ENGINEERING           | \PhpOffice\PhpSpreadsheet\Calculation\Engineering\BitWise::BITOR
 BITRSHIFT                | CATEGORY_ENGINEERING           | \PhpOffice\PhpSpreadsheet\Calculation\Engineering\BitWise::BITRSHIFT
 BITXOR                   | CATEGORY_ENGINEERING           | \PhpOffice\PhpSpreadsheet\Calculation\Engineering\BitWise::BITXOR
-BYCOL                    | CATEGORY_LOGICAL               | **Not yet Implemented**
-BYROW                    | CATEGORY_LOGICAL               | **Not yet Implemented**
+BYCOL                    | CATEGORY_LOGICAL               | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+BYROW                    | CATEGORY_LOGICAL               | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 
 ## C
 
@@ -71,7 +71,7 @@ Excel Function           | Category                       | PhpSpreadsheet Funct
 CEILING                  | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Ceiling::ceiling
 CEILING.MATH             | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Ceiling::math
 CEILING.PRECISE          | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Ceiling::precise
-CELL                     | CATEGORY_INFORMATION           | **Not yet Implemented**
+CELL                     | CATEGORY_INFORMATION           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 CHAR                     | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\TextData\CharacterConvert::character
 CHIDIST                  | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\ChiSquared::distributionRightTail
 CHIINV                   | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\ChiSquared::inverseRightTail
@@ -95,7 +95,7 @@ CONCAT                   | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpread
 CONCATENATE              | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Concatenate::actualCONCATENATE
 CONFIDENCE               | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Confidence::CONFIDENCE
 CONFIDENCE.NORM          | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Confidence::CONFIDENCE
-CONFIDENCE.T             | CATEGORY_STATISTICAL           | **Not yet Implemented**
+CONFIDENCE.T             | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 CONVERT                  | CATEGORY_ENGINEERING           | \PhpOffice\PhpSpreadsheet\Calculation\Engineering\ConvertUOM::CONVERT
 CORREL                   | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Trends::CORREL
 COS                      | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig\Cosine::cos
@@ -115,17 +115,17 @@ COUPNUM                  | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpread
 COUPPCD                  | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\Coupons::COUPPCD
 COVAR                    | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Trends::COVAR
 COVARIANCE.P             | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Trends::COVAR
-COVARIANCE.S             | CATEGORY_STATISTICAL           | **Not yet Implemented**
+COVARIANCE.S             | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 CRITBINOM                | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Binomial::inverse
 CSC                      | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig\Cosecant::csc
 CSCH                     | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig\Cosecant::csch
-CUBEKPIMEMBER            | CATEGORY_CUBE                  | **Not yet Implemented**
-CUBEMEMBER               | CATEGORY_CUBE                  | **Not yet Implemented**
-CUBEMEMBERPROPERTY       | CATEGORY_CUBE                  | **Not yet Implemented**
-CUBERANKEDMEMBER         | CATEGORY_CUBE                  | **Not yet Implemented**
-CUBESET                  | CATEGORY_CUBE                  | **Not yet Implemented**
-CUBESETCOUNT             | CATEGORY_CUBE                  | **Not yet Implemented**
-CUBEVALUE                | CATEGORY_CUBE                  | **Not yet Implemented**
+CUBEKPIMEMBER            | CATEGORY_CUBE                  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+CUBEMEMBER               | CATEGORY_CUBE                  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+CUBEMEMBERPROPERTY       | CATEGORY_CUBE                  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+CUBERANKEDMEMBER         | CATEGORY_CUBE                  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+CUBESET                  | CATEGORY_CUBE                  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+CUBESETCOUNT             | CATEGORY_CUBE                  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+CUBEVALUE                | CATEGORY_CUBE                  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 CUMIPMT                  | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Constant\Periodic\Cumulative::interest
 CUMPRINC                 | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Constant\Periodic\Cumulative::principal
 
@@ -135,21 +135,21 @@ Excel Function           | Category                       | PhpSpreadsheet Funct
 -------------------------|--------------------------------|--------------------------------------
 DATE                     | CATEGORY_DATE_AND_TIME         | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\Date::fromYMD
 DATEDIF                  | CATEGORY_DATE_AND_TIME         | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\Difference::interval
-DATESTRING               | CATEGORY_DATE_AND_TIME         | **Not yet Implemented**
+DATESTRING               | CATEGORY_DATE_AND_TIME         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 DATEVALUE                | CATEGORY_DATE_AND_TIME         | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\DateValue::fromString
 DAVERAGE                 | CATEGORY_DATABASE              | \PhpOffice\PhpSpreadsheet\Calculation\Database\DAverage::evaluate
 DAY                      | CATEGORY_DATE_AND_TIME         | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\DateParts::day
 DAYS                     | CATEGORY_DATE_AND_TIME         | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\Days::between
 DAYS360                  | CATEGORY_DATE_AND_TIME         | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\Days360::between
 DB                       | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\Depreciation::DB
-DBCS                     | CATEGORY_TEXT_AND_DATA         | **Not yet Implemented**
+DBCS                     | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 DCOUNT                   | CATEGORY_DATABASE              | \PhpOffice\PhpSpreadsheet\Calculation\Database\DCount::evaluate
 DCOUNTA                  | CATEGORY_DATABASE              | \PhpOffice\PhpSpreadsheet\Calculation\Database\DCountA::evaluate
 DDB                      | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\Depreciation::DDB
 DEC2BIN                  | CATEGORY_ENGINEERING           | \PhpOffice\PhpSpreadsheet\Calculation\Engineering\ConvertDecimal::toBinary
 DEC2HEX                  | CATEGORY_ENGINEERING           | \PhpOffice\PhpSpreadsheet\Calculation\Engineering\ConvertDecimal::toHex
 DEC2OCT                  | CATEGORY_ENGINEERING           | \PhpOffice\PhpSpreadsheet\Calculation\Engineering\ConvertDecimal::toOctal
-DECIMAL                  | CATEGORY_MATH_AND_TRIG         | **Not yet Implemented**
+DECIMAL                  | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 DEGREES                  | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Angle::toDegrees
 DELTA                    | CATEGORY_ENGINEERING           | \PhpOffice\PhpSpreadsheet\Calculation\Engineering\Compare::DELTA
 DEVSQ                    | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Deviations::sumSquares
@@ -165,7 +165,7 @@ DROP                     | CATEGORY_LOOKUP_AND_REFERENCE  | \PhpOffice\PhpSpread
 DSTDEV                   | CATEGORY_DATABASE              | \PhpOffice\PhpSpreadsheet\Calculation\Database\DStDev::evaluate
 DSTDEVP                  | CATEGORY_DATABASE              | \PhpOffice\PhpSpreadsheet\Calculation\Database\DStDevP::evaluate
 DSUM                     | CATEGORY_DATABASE              | \PhpOffice\PhpSpreadsheet\Calculation\Database\DSum::evaluate
-DURATION                 | CATEGORY_FINANCIAL             | **Not yet Implemented**
+DURATION                 | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 DVAR                     | CATEGORY_DATABASE              | \PhpOffice\PhpSpreadsheet\Calculation\Database\DVar::evaluate
 DVARP                    | CATEGORY_DATABASE              | \PhpOffice\PhpSpreadsheet\Calculation\Database\DVarP::evaluate
 
@@ -173,7 +173,7 @@ DVARP                    | CATEGORY_DATABASE              | \PhpOffice\PhpSpread
 
 Excel Function           | Category                       | PhpSpreadsheet Function
 -------------------------|--------------------------------|--------------------------------------
-ECMA.CEILING             | CATEGORY_MATH_AND_TRIG         | **Not yet Implemented**
+ECMA.CEILING             | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 EDATE                    | CATEGORY_DATE_AND_TIME         | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\Month::adjust
 EFFECT                   | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\InterestRate::effective
 ENCODEURL                | CATEGORY_WEB                   | \PhpOffice\PhpSpreadsheet\Calculation\Web\Service::urlEncode
@@ -195,19 +195,19 @@ EXPONDIST                | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpread
 Excel Function           | Category                       | PhpSpreadsheet Function
 -------------------------|--------------------------------|--------------------------------------
 F.DIST                   | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\F::distribution
-F.DIST.RT                | CATEGORY_STATISTICAL           | **Not yet Implemented**
-F.INV                    | CATEGORY_STATISTICAL           | **Not yet Implemented**
-F.INV.RT                 | CATEGORY_STATISTICAL           | **Not yet Implemented**
-F.TEST                   | CATEGORY_STATISTICAL           | **Not yet Implemented**
+F.DIST.RT                | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+F.INV                    | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+F.INV.RT                 | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+F.TEST                   | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 FACT                     | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Factorial::fact
 FACTDOUBLE               | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Factorial::factDouble
 FALSE                    | CATEGORY_LOGICAL               | \PhpOffice\PhpSpreadsheet\Calculation\Logical\Boolean::FALSE
-FDIST                    | CATEGORY_STATISTICAL           | **Not yet Implemented**
+FDIST                    | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 FILTER                   | CATEGORY_LOOKUP_AND_REFERENCE  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Filter::filter
-FILTERXML                | CATEGORY_WEB                   | **Not yet Implemented**
+FILTERXML                | CATEGORY_WEB                   | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 FIND                     | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Search::sensitive
 FINDB                    | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Search::sensitive
-FINV                     | CATEGORY_STATISTICAL           | **Not yet Implemented**
+FINV                     | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 FISHER                   | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Fisher::distribution
 FISHERINV                | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Fisher::inverse
 FIXED                    | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Format::FIXEDFORMAT
@@ -215,14 +215,14 @@ FLOOR                    | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpread
 FLOOR.MATH               | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Floor::math
 FLOOR.PRECISE            | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Floor::precise
 FORECAST                 | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Trends::FORECAST
-FORECAST.ETS             | CATEGORY_STATISTICAL           | **Not yet Implemented**
-FORECAST.ETS.CONFINT     | CATEGORY_STATISTICAL           | **Not yet Implemented**
-FORECAST.ETS.SEASONALITY | CATEGORY_STATISTICAL           | **Not yet Implemented**
-FORECAST.ETS.STAT        | CATEGORY_STATISTICAL           | **Not yet Implemented**
+FORECAST.ETS             | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+FORECAST.ETS.CONFINT     | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+FORECAST.ETS.SEASONALITY | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+FORECAST.ETS.STAT        | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 FORECAST.LINEAR          | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Trends::FORECAST
 FORMULATEXT              | CATEGORY_LOOKUP_AND_REFERENCE  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Formula::text
-FREQUENCY                | CATEGORY_STATISTICAL           | **Not yet Implemented**
-FTEST                    | CATEGORY_STATISTICAL           | **Not yet Implemented**
+FREQUENCY                | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+FTEST                    | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 FV                       | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Constant\Periodic::futureValue
 FVSCHEDULE               | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Single::futureValue
 
@@ -241,8 +241,8 @@ GAUSS                    | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpread
 GCD                      | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Gcd::evaluate
 GEOMEAN                  | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Averages\Mean::geometric
 GESTEP                   | CATEGORY_ENGINEERING           | \PhpOffice\PhpSpreadsheet\Calculation\Engineering\Compare::GESTEP
-GETPIVOTDATA             | CATEGORY_LOOKUP_AND_REFERENCE  | **Not yet Implemented**
-GROUPBY                  | CATEGORY_LOOKUP_AND_REFERENCE  | **Not yet Implemented**
+GETPIVOTDATA             | CATEGORY_LOOKUP_AND_REFERENCE  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+GROUPBY                  | CATEGORY_LOOKUP_AND_REFERENCE  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 GROWTH                   | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Trends::GROWTH
 
 ## H
@@ -257,7 +257,7 @@ HLOOKUP                  | CATEGORY_LOOKUP_AND_REFERENCE  | \PhpOffice\PhpSpread
 HOUR                     | CATEGORY_DATE_AND_TIME         | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\TimeParts::hour
 HSTACK                   | CATEGORY_LOOKUP_AND_REFERENCE  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Hstack::hstack
 HYPERLINK                | CATEGORY_LOOKUP_AND_REFERENCE  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Hyperlink::set
-HYPGEOM.DIST             | CATEGORY_STATISTICAL           | **Not yet Implemented**
+HYPGEOM.DIST             | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 HYPGEOMDIST              | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\HyperGeometric::distribution
 
 ## I
@@ -295,7 +295,7 @@ IMSUM                    | CATEGORY_ENGINEERING           | \PhpOffice\PhpSpread
 IMTAN                    | CATEGORY_ENGINEERING           | \PhpOffice\PhpSpreadsheet\Calculation\Engineering\ComplexFunctions::IMTAN
 INDEX                    | CATEGORY_LOOKUP_AND_REFERENCE  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Matrix::index
 INDIRECT                 | CATEGORY_LOOKUP_AND_REFERENCE  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Indirect::INDIRECT
-INFO                     | CATEGORY_INFORMATION           | **Not yet Implemented**
+INFO                     | CATEGORY_INFORMATION           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 INT                      | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\IntClass::evaluate
 INTERCEPT                | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Trends::INTERCEPT
 INTRATE                  | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\Securities\Rates::interest
@@ -310,20 +310,20 @@ ISLOGICAL                | CATEGORY_INFORMATION           | \PhpOffice\PhpSpread
 ISNA                     | CATEGORY_INFORMATION           | \PhpOffice\PhpSpreadsheet\Calculation\Information\ErrorValue::isNa
 ISNONTEXT                | CATEGORY_INFORMATION           | \PhpOffice\PhpSpreadsheet\Calculation\Information\Value::isNonText
 ISNUMBER                 | CATEGORY_INFORMATION           | \PhpOffice\PhpSpreadsheet\Calculation\Information\Value::isNumber
-ISO.CEILING              | CATEGORY_MATH_AND_TRIG         | **Not yet Implemented**
+ISO.CEILING              | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 ISODD                    | CATEGORY_INFORMATION           | \PhpOffice\PhpSpreadsheet\Calculation\Information\Value::isOdd
-ISOMITTED                | CATEGORY_INFORMATION           | **Not yet Implemented**
+ISOMITTED                | CATEGORY_INFORMATION           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 ISOWEEKNUM               | CATEGORY_DATE_AND_TIME         | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\Week::isoWeekNumber
 ISPMT                    | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Constant\Periodic\Interest::schedulePayment
 ISREF                    | CATEGORY_INFORMATION           | \PhpOffice\PhpSpreadsheet\Calculation\Information\Value::isRef
 ISTEXT                   | CATEGORY_INFORMATION           | \PhpOffice\PhpSpreadsheet\Calculation\Information\Value::isText
-ISTHAIDIGIT              | CATEGORY_TEXT_AND_DATA         | **Not yet Implemented**
+ISTHAIDIGIT              | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 
 ## J
 
 Excel Function           | Category                       | PhpSpreadsheet Function
 -------------------------|--------------------------------|--------------------------------------
-JIS                      | CATEGORY_TEXT_AND_DATA         | **Not yet Implemented**
+JIS                      | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 
 ## K
 
@@ -335,14 +335,14 @@ KURT                     | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpread
 
 Excel Function           | Category                       | PhpSpreadsheet Function
 -------------------------|--------------------------------|--------------------------------------
-LAMBDA                   | CATEGORY_LOGICAL               | **Not yet Implemented**
+LAMBDA                   | CATEGORY_LOGICAL               | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 LARGE                    | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Size::large
 LCM                      | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Lcm::evaluate
 LEFT                     | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Extract::left
 LEFTB                    | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Extract::left
 LEN                      | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Text::length
 LENB                     | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Text::length
-LET                      | CATEGORY_LOGICAL               | **Not yet Implemented**
+LET                      | CATEGORY_LOGICAL               | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 LINEST                   | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Trends::LINEST
 LN                       | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Logarithms::natural
 LOG                      | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Logarithms::withBase
@@ -359,16 +359,16 @@ LOWER                    | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpread
 
 Excel Function           | Category                       | PhpSpreadsheet Function
 -------------------------|--------------------------------|--------------------------------------
-MAKEARRAY                | CATEGORY_LOGICAL               | **Not yet Implemented**
-MAP                      | CATEGORY_LOGICAL               | **Not yet Implemented**
+MAKEARRAY                | CATEGORY_LOGICAL               | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+MAP                      | CATEGORY_LOGICAL               | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 MATCH                    | CATEGORY_LOOKUP_AND_REFERENCE  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\ExcelMatch::MATCH
 MAX                      | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Maximum::max
 MAXA                     | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Maximum::maxA
 MAXIFS                   | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Conditional::MAXIFS
 MDETERM                  | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\MatrixFunctions::determinant
-MDURATION                | CATEGORY_FINANCIAL             | **Not yet Implemented**
+MDURATION                | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 MEDIAN                   | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Averages::median
-MEDIANIF                 | CATEGORY_STATISTICAL           | **Not yet Implemented**
+MEDIANIF                 | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 MID                      | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Extract::mid
 MIDB                     | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Extract::mid
 MIN                      | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Minimum::min
@@ -380,7 +380,7 @@ MIRR                     | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpread
 MMULT                    | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\MatrixFunctions::multiply
 MOD                      | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Operations::mod
 MODE                     | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Averages::mode
-MODE.MULT                | CATEGORY_STATISTICAL           | **Not yet Implemented**
+MODE.MULT                | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 MODE.SNGL                | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Averages::mode
 MONTH                    | CATEGORY_DATE_AND_TIME         | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\DateParts::month
 MROUND                   | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Round::multiple
@@ -393,10 +393,10 @@ Excel Function           | Category                       | PhpSpreadsheet Funct
 -------------------------|--------------------------------|--------------------------------------
 N                        | CATEGORY_INFORMATION           | \PhpOffice\PhpSpreadsheet\Calculation\Information\Value::asNumber
 NA                       | CATEGORY_INFORMATION           | \PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError::NA
-NEGBINOM.DIST            | CATEGORY_STATISTICAL           | **Not yet Implemented**
+NEGBINOM.DIST            | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 NEGBINOMDIST             | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Binomial::negative
 NETWORKDAYS              | CATEGORY_DATE_AND_TIME         | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\NetworkDays::count
-NETWORKDAYS.INTL         | CATEGORY_DATE_AND_TIME         | **Not yet Implemented**
+NETWORKDAYS.INTL         | CATEGORY_DATE_AND_TIME         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 NOMINAL                  | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\InterestRate::nominal
 NORM.DIST                | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Normal::distribution
 NORM.INV                 | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Normal::inverse
@@ -410,7 +410,7 @@ NOT                      | CATEGORY_LOGICAL               | \PhpOffice\PhpSpread
 NOW                      | CATEGORY_DATE_AND_TIME         | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\Current::now
 NPER                     | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Constant\Periodic::periods
 NPV                      | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Variable\Periodic::presentValue
-NUMBERSTRING             | CATEGORY_TEXT_AND_DATA         | **Not yet Implemented**
+NUMBERSTRING             | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 NUMBERVALUE              | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Format::NUMBERVALUE
 
 ## O
@@ -421,10 +421,10 @@ OCT2BIN                  | CATEGORY_ENGINEERING           | \PhpOffice\PhpSpread
 OCT2DEC                  | CATEGORY_ENGINEERING           | \PhpOffice\PhpSpreadsheet\Calculation\Engineering\ConvertOctal::toDecimal
 OCT2HEX                  | CATEGORY_ENGINEERING           | \PhpOffice\PhpSpreadsheet\Calculation\Engineering\ConvertOctal::toHex
 ODD                      | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Round::odd
-ODDFPRICE                | CATEGORY_FINANCIAL             | **Not yet Implemented**
-ODDFYIELD                | CATEGORY_FINANCIAL             | **Not yet Implemented**
-ODDLPRICE                | CATEGORY_FINANCIAL             | **Not yet Implemented**
-ODDLYIELD                | CATEGORY_FINANCIAL             | **Not yet Implemented**
+ODDFPRICE                | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+ODDFYIELD                | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+ODDLPRICE                | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+ODDLYIELD                | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 OFFSET                   | CATEGORY_LOOKUP_AND_REFERENCE  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Offset::OFFSET
 OR                       | CATEGORY_LOGICAL               | \PhpOffice\PhpSpreadsheet\Calculation\Logical\Operations::logicalOr
 
@@ -435,15 +435,15 @@ Excel Function           | Category                       | PhpSpreadsheet Funct
 PDURATION                | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Single::periods
 PEARSON                  | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Trends::CORREL
 PERCENTILE               | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Percentiles::PERCENTILE
-PERCENTILE.EXC           | CATEGORY_STATISTICAL           | **Not yet Implemented**
+PERCENTILE.EXC           | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 PERCENTILE.INC           | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Percentiles::PERCENTILE
 PERCENTRANK              | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Percentiles::PERCENTRANK
-PERCENTRANK.EXC          | CATEGORY_STATISTICAL           | **Not yet Implemented**
+PERCENTRANK.EXC          | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 PERCENTRANK.INC          | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Percentiles::PERCENTRANK
 PERMUT                   | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Permutations::PERMUT
 PERMUTATIONA             | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Permutations::PERMUTATIONA
-PHI                      | CATEGORY_STATISTICAL           | **Not yet Implemented**
-PHONETIC                 | CATEGORY_TEXT_AND_DATA         | **Not yet Implemented**
+PHI                      | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+PHONETIC                 | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 PI                       | CATEGORY_MATH_AND_TRIG         | pi
 PMT                      | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Constant\Periodic\Payments::annuity
 POISSON                  | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Poisson::distribution
@@ -453,7 +453,7 @@ PPMT                     | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpread
 PRICE                    | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\Securities\Price::price
 PRICEDISC                | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\Securities\Price::priceDiscounted
 PRICEMAT                 | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\Securities\Price::priceAtMaturity
-PROB                     | CATEGORY_STATISTICAL           | **Not yet Implemented**
+PROB                     | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 PRODUCT                  | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Operations::product
 PROPER                   | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\TextData\CaseConvert::proper
 PV                       | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Constant\Periodic::presentValue
@@ -463,7 +463,7 @@ PV                       | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpread
 Excel Function           | Category                       | PhpSpreadsheet Function
 -------------------------|--------------------------------|--------------------------------------
 QUARTILE                 | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Percentiles::QUARTILE
-QUARTILE.EXC             | CATEGORY_STATISTICAL           | **Not yet Implemented**
+QUARTILE.EXC             | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 QUARTILE.INC             | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Percentiles::QUARTILE
 QUOTIENT                 | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Operations::quotient
 
@@ -476,11 +476,11 @@ RAND                     | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpread
 RANDARRAY                | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Random::randArray
 RANDBETWEEN              | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Random::randBetween
 RANK                     | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Percentiles::RANK
-RANK.AVG                 | CATEGORY_STATISTICAL           | **Not yet Implemented**
+RANK.AVG                 | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 RANK.EQ                  | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Percentiles::RANK
 RATE                     | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Constant\Periodic\Interest::rate
 RECEIVED                 | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\Securities\Price::received
-REDUCE                   | CATEGORY_LOGICAL               | **Not yet Implemented**
+REDUCE                   | CATEGORY_LOGICAL               | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 REPLACE                  | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Replace::replace
 REPLACEB                 | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Replace::replace
 REPT                     | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Concatenate::builtinREPT
@@ -488,21 +488,21 @@ RIGHT                    | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpread
 RIGHTB                   | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Extract::right
 ROMAN                    | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Roman::evaluate
 ROUND                    | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Round::round
-ROUNDBAHTDOWN            | CATEGORY_MATH_AND_TRIG         | **Not yet Implemented**
-ROUNDBAHTUP              | CATEGORY_MATH_AND_TRIG         | **Not yet Implemented**
+ROUNDBAHTDOWN            | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+ROUNDBAHTUP              | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 ROUNDDOWN                | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Round::down
 ROUNDUP                  | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Round::up
 ROW                      | CATEGORY_LOOKUP_AND_REFERENCE  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\RowColumnInformation::ROW
 ROWS                     | CATEGORY_LOOKUP_AND_REFERENCE  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\RowColumnInformation::ROWS
 RRI                      | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Single::interestRate
 RSQ                      | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Trends::RSQ
-RTD                      | CATEGORY_LOOKUP_AND_REFERENCE  | **Not yet Implemented**
+RTD                      | CATEGORY_LOOKUP_AND_REFERENCE  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 
 ## S
 
 Excel Function           | Category                       | PhpSpreadsheet Function
 -------------------------|--------------------------------|--------------------------------------
-SCAN                     | CATEGORY_LOGICAL               | **Not yet Implemented**
+SCAN                     | CATEGORY_LOGICAL               | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 SEARCH                   | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Search::insensitive
 SEARCHB                  | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Search::insensitive
 SEC                      | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig\Secant::sec
@@ -510,14 +510,14 @@ SECH                     | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpread
 SECOND                   | CATEGORY_DATE_AND_TIME         | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\TimeParts::second
 SEQUENCE                 | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\MatrixFunctions::sequence
 SERIESSUM                | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\SeriesSum::evaluate
-SHEET                    | CATEGORY_INFORMATION           | **Not yet Implemented**
-SHEETS                   | CATEGORY_INFORMATION           | **Not yet Implemented**
+SHEET                    | CATEGORY_INFORMATION           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+SHEETS                   | CATEGORY_INFORMATION           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 SIGN                     | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Sign::evaluate
 SIN                      | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig\Sine::sin
 SINGLE                   | CATEGORY_MICROSOFT_INTERNAL    | \PhpOffice\PhpSpreadsheet\Calculation\Internal\ExcelArrayPseudoFunctions::single
 SINH                     | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig\Sine::sinh
 SKEW                     | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Deviations::skew
-SKEW.P                   | CATEGORY_STATISTICAL           | **Not yet Implemented**
+SKEW.P                   | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 SLN                      | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\Depreciation::SLN
 SLOPE                    | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Trends::SLOPE
 SMALL                    | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Size::small
@@ -551,12 +551,12 @@ SYD                      | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpread
 Excel Function           | Category                       | PhpSpreadsheet Function
 -------------------------|--------------------------------|--------------------------------------
 T                        | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Text::test
-T.DIST                   | CATEGORY_STATISTICAL           | **Not yet Implemented**
-T.DIST.2T                | CATEGORY_STATISTICAL           | **Not yet Implemented**
-T.DIST.RT                | CATEGORY_STATISTICAL           | **Not yet Implemented**
+T.DIST                   | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+T.DIST.2T                | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+T.DIST.RT                | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 T.INV                    | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\StudentT::inverse
-T.INV.2T                 | CATEGORY_STATISTICAL           | **Not yet Implemented**
-T.TEST                   | CATEGORY_STATISTICAL           | **Not yet Implemented**
+T.INV.2T                 | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+T.TEST                   | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 TAKE                     | CATEGORY_LOOKUP_AND_REFERENCE  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\ChooseRowsEtc::take
 TAN                      | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig\Tangent::tan
 TANH                     | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig\Tangent::tanh
@@ -569,13 +569,13 @@ TEXTAFTER                | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpread
 TEXTBEFORE               | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Extract::before
 TEXTJOIN                 | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Concatenate::TEXTJOIN
 TEXTSPLIT                | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Text::split
-THAIDAYOFWEEK            | CATEGORY_DATE_AND_TIME         | **Not yet Implemented**
-THAIDIGIT                | CATEGORY_TEXT_AND_DATA         | **Not yet Implemented**
-THAIMONTHOFYEAR          | CATEGORY_DATE_AND_TIME         | **Not yet Implemented**
-THAINUMSOUND             | CATEGORY_TEXT_AND_DATA         | **Not yet Implemented**
-THAINUMSTRING            | CATEGORY_TEXT_AND_DATA         | **Not yet Implemented**
-THAISTRINGLENGTH         | CATEGORY_TEXT_AND_DATA         | **Not yet Implemented**
-THAIYEAR                 | CATEGORY_DATE_AND_TIME         | **Not yet Implemented**
+THAIDAYOFWEEK            | CATEGORY_DATE_AND_TIME         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+THAIDIGIT                | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+THAIMONTHOFYEAR          | CATEGORY_DATE_AND_TIME         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+THAINUMSOUND             | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+THAINUMSTRING            | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+THAISTRINGLENGTH         | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+THAIYEAR                 | CATEGORY_DATE_AND_TIME         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 TIME                     | CATEGORY_DATE_AND_TIME         | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\Time::fromHMS
 TIMEVALUE                | CATEGORY_DATE_AND_TIME         | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\TimeValue::fromString
 TINV                     | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\StudentT::inverse
@@ -588,7 +588,7 @@ TRIM                     | CATEGORY_TEXT_AND_DATA         | \PhpOffice\PhpSpread
 TRIMMEAN                 | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Averages\Mean::trim
 TRUE                     | CATEGORY_LOGICAL               | \PhpOffice\PhpSpreadsheet\Calculation\Logical\Boolean::TRUE
 TRUNC                    | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trunc::evaluate
-TTEST                    | CATEGORY_STATISTICAL           | **Not yet Implemented**
+TTEST                    | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 TYPE                     | CATEGORY_INFORMATION           | \PhpOffice\PhpSpreadsheet\Calculation\Information\Value::type
 
 ## U
@@ -613,7 +613,7 @@ VAR.S                    | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpread
 VARA                     | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Variances::VARA
 VARP                     | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Variances::VARP
 VARPA                    | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Variances::VARPA
-VDB                      | CATEGORY_FINANCIAL             | **Not yet Implemented**
+VDB                      | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 VLOOKUP                  | CATEGORY_LOOKUP_AND_REFERENCE  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\VLookup::lookup
 VSTACK                   | CATEGORY_LOOKUP_AND_REFERENCE  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Vstack::vstack
 
@@ -627,17 +627,17 @@ WEEKNUM                  | CATEGORY_DATE_AND_TIME         | \PhpOffice\PhpSpread
 WEIBULL                  | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Weibull::distribution
 WEIBULL.DIST             | CATEGORY_STATISTICAL           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Weibull::distribution
 WORKDAY                  | CATEGORY_DATE_AND_TIME         | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\WorkDay::date
-WORKDAY.INTL             | CATEGORY_DATE_AND_TIME         | **Not yet Implemented**
-WRAPCOLS                 | CATEGORY_MATH_AND_TRIG         | **Not yet Implemented**
-WRAPROWS                 | CATEGORY_MATH_AND_TRIG         | **Not yet Implemented**
+WORKDAY.INTL             | CATEGORY_DATE_AND_TIME         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+WRAPCOLS                 | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+WRAPROWS                 | CATEGORY_MATH_AND_TRIG         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 
 ## X
 
 Excel Function           | Category                       | PhpSpreadsheet Function
 -------------------------|--------------------------------|--------------------------------------
 XIRR                     | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Variable\NonPeriodic::rate
-XLOOKUP                  | CATEGORY_LOOKUP_AND_REFERENCE  | **Not yet Implemented**
-XMATCH                   | CATEGORY_LOOKUP_AND_REFERENCE  | **Not yet Implemented**
+XLOOKUP                  | CATEGORY_LOOKUP_AND_REFERENCE  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+XMATCH                   | CATEGORY_LOOKUP_AND_REFERENCE  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XMatch::match
 XNPV                     | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Variable\NonPeriodic::presentValue
 XOR                      | CATEGORY_LOGICAL               | \PhpOffice\PhpSpreadsheet\Calculation\Logical\Operations::logicalXor
 
@@ -647,7 +647,7 @@ Excel Function           | Category                       | PhpSpreadsheet Funct
 -------------------------|--------------------------------|--------------------------------------
 YEAR                     | CATEGORY_DATE_AND_TIME         | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\DateParts::year
 YEARFRAC                 | CATEGORY_DATE_AND_TIME         | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\YearFrac::fraction
-YIELD                    | CATEGORY_FINANCIAL             | **Not yet Implemented**
+YIELD                    | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 YIELDDISC                | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\Securities\Yields::yieldDiscounted
 YIELDMAT                 | CATEGORY_FINANCIAL             | \PhpOffice\PhpSpreadsheet\Calculation\Financial\Securities\Yields::yieldAtMaturity
 

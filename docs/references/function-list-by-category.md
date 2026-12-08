@@ -4,13 +4,13 @@
 
 Excel Function           | PhpSpreadsheet Function
 -------------------------|--------------------------------------
-CUBEKPIMEMBER            | **Not yet Implemented**
-CUBEMEMBER               | **Not yet Implemented**
-CUBEMEMBERPROPERTY       | **Not yet Implemented**
-CUBERANKEDMEMBER         | **Not yet Implemented**
-CUBESET                  | **Not yet Implemented**
-CUBESETCOUNT             | **Not yet Implemented**
-CUBEVALUE                | **Not yet Implemented**
+CUBEKPIMEMBER            | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+CUBEMEMBER               | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+CUBEMEMBERPROPERTY       | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+CUBERANKEDMEMBER         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+CUBESET                  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+CUBESETCOUNT             | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+CUBEVALUE                | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 
 ## CATEGORY_DATABASE
 
@@ -35,7 +35,7 @@ Excel Function           | PhpSpreadsheet Function
 -------------------------|--------------------------------------
 DATE                     | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\Date::fromYMD
 DATEDIF                  | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\Difference::interval
-DATESTRING               | **Not yet Implemented**
+DATESTRING               | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 DATEVALUE                | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\DateValue::fromString
 DAY                      | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\DateParts::day
 DAYS                     | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\Days::between
@@ -47,19 +47,19 @@ ISOWEEKNUM               | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\W
 MINUTE                   | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\TimeParts::minute
 MONTH                    | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\DateParts::month
 NETWORKDAYS              | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\NetworkDays::count
-NETWORKDAYS.INTL         | **Not yet Implemented**
+NETWORKDAYS.INTL         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 NOW                      | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\Current::now
 SECOND                   | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\TimeParts::second
-THAIDAYOFWEEK            | **Not yet Implemented**
-THAIMONTHOFYEAR          | **Not yet Implemented**
-THAIYEAR                 | **Not yet Implemented**
+THAIDAYOFWEEK            | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+THAIMONTHOFYEAR          | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+THAIYEAR                 | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 TIME                     | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\Time::fromHMS
 TIMEVALUE                | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\TimeValue::fromString
 TODAY                    | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\Current::today
 WEEKDAY                  | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\Week::day
 WEEKNUM                  | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\Week::number
 WORKDAY                  | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\WorkDay::date
-WORKDAY.INTL             | **Not yet Implemented**
+WORKDAY.INTL             | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 YEAR                     | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\DateParts::year
 YEARFRAC                 | \PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\YearFrac::fraction
 
@@ -143,7 +143,7 @@ DDB                      | \PhpOffice\PhpSpreadsheet\Calculation\Financial\Depre
 DISC                     | \PhpOffice\PhpSpreadsheet\Calculation\Financial\Securities\Rates::discount
 DOLLARDE                 | \PhpOffice\PhpSpreadsheet\Calculation\Financial\Dollar::decimal
 DOLLARFR                 | \PhpOffice\PhpSpreadsheet\Calculation\Financial\Dollar::fractional
-DURATION                 | **Not yet Implemented**
+DURATION                 | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 EFFECT                   | \PhpOffice\PhpSpreadsheet\Calculation\Financial\InterestRate::effective
 FV                       | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Constant\Periodic::futureValue
 FVSCHEDULE               | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Single::futureValue
@@ -151,15 +151,15 @@ INTRATE                  | \PhpOffice\PhpSpreadsheet\Calculation\Financial\Secur
 IPMT                     | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Constant\Periodic\Interest::payment
 IRR                      | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Variable\Periodic::rate
 ISPMT                    | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Constant\Periodic\Interest::schedulePayment
-MDURATION                | **Not yet Implemented**
+MDURATION                | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 MIRR                     | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Variable\Periodic::modifiedRate
 NOMINAL                  | \PhpOffice\PhpSpreadsheet\Calculation\Financial\InterestRate::nominal
 NPER                     | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Constant\Periodic::periods
 NPV                      | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Variable\Periodic::presentValue
-ODDFPRICE                | **Not yet Implemented**
-ODDFYIELD                | **Not yet Implemented**
-ODDLPRICE                | **Not yet Implemented**
-ODDLYIELD                | **Not yet Implemented**
+ODDFPRICE                | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+ODDFYIELD                | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+ODDLPRICE                | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+ODDLYIELD                | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 PDURATION                | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Single::periods
 PMT                      | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Constant\Periodic\Payments::annuity
 PPMT                     | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Constant\Periodic\Payments::interestPayment
@@ -176,10 +176,10 @@ TBILLEQ                  | \PhpOffice\PhpSpreadsheet\Calculation\Financial\Treas
 TBILLPRICE               | \PhpOffice\PhpSpreadsheet\Calculation\Financial\TreasuryBill::price
 TBILLYIELD               | \PhpOffice\PhpSpreadsheet\Calculation\Financial\TreasuryBill::yield
 USDOLLAR                 | \PhpOffice\PhpSpreadsheet\Calculation\Financial\Dollar::format
-VDB                      | **Not yet Implemented**
+VDB                      | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 XIRR                     | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Variable\NonPeriodic::rate
 XNPV                     | \PhpOffice\PhpSpreadsheet\Calculation\Financial\CashFlow\Variable\NonPeriodic::presentValue
-YIELD                    | **Not yet Implemented**
+YIELD                    | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 YIELDDISC                | \PhpOffice\PhpSpreadsheet\Calculation\Financial\Securities\Yields::yieldDiscounted
 YIELDMAT                 | \PhpOffice\PhpSpreadsheet\Calculation\Financial\Securities\Yields::yieldAtMaturity
 
@@ -187,9 +187,9 @@ YIELDMAT                 | \PhpOffice\PhpSpreadsheet\Calculation\Financial\Secur
 
 Excel Function           | PhpSpreadsheet Function
 -------------------------|--------------------------------------
-CELL                     | **Not yet Implemented**
+CELL                     | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 ERROR.TYPE               | \PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError::type
-INFO                     | **Not yet Implemented**
+INFO                     | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 ISBLANK                  | \PhpOffice\PhpSpreadsheet\Calculation\Information\Value::isBlank
 ISERR                    | \PhpOffice\PhpSpreadsheet\Calculation\Information\ErrorValue::isErr
 ISERROR                  | \PhpOffice\PhpSpreadsheet\Calculation\Information\ErrorValue::isError
@@ -200,13 +200,13 @@ ISNA                     | \PhpOffice\PhpSpreadsheet\Calculation\Information\Err
 ISNONTEXT                | \PhpOffice\PhpSpreadsheet\Calculation\Information\Value::isNonText
 ISNUMBER                 | \PhpOffice\PhpSpreadsheet\Calculation\Information\Value::isNumber
 ISODD                    | \PhpOffice\PhpSpreadsheet\Calculation\Information\Value::isOdd
-ISOMITTED                | **Not yet Implemented**
+ISOMITTED                | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 ISREF                    | \PhpOffice\PhpSpreadsheet\Calculation\Information\Value::isRef
 ISTEXT                   | \PhpOffice\PhpSpreadsheet\Calculation\Information\Value::isText
 N                        | \PhpOffice\PhpSpreadsheet\Calculation\Information\Value::asNumber
 NA                       | \PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError::NA
-SHEET                    | **Not yet Implemented**
-SHEETS                   | **Not yet Implemented**
+SHEET                    | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+SHEETS                   | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 TYPE                     | \PhpOffice\PhpSpreadsheet\Calculation\Information\Value::type
 
 ## CATEGORY_LOGICAL
@@ -214,21 +214,21 @@ TYPE                     | \PhpOffice\PhpSpreadsheet\Calculation\Information\Val
 Excel Function           | PhpSpreadsheet Function
 -------------------------|--------------------------------------
 AND                      | \PhpOffice\PhpSpreadsheet\Calculation\Logical\Operations::logicalAnd
-BYCOL                    | **Not yet Implemented**
-BYROW                    | **Not yet Implemented**
+BYCOL                    | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+BYROW                    | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 FALSE                    | \PhpOffice\PhpSpreadsheet\Calculation\Logical\Boolean::FALSE
 IF                       | \PhpOffice\PhpSpreadsheet\Calculation\Logical\Conditional::statementIf
 IFERROR                  | \PhpOffice\PhpSpreadsheet\Calculation\Logical\Conditional::IFERROR
 IFNA                     | \PhpOffice\PhpSpreadsheet\Calculation\Logical\Conditional::IFNA
 IFS                      | \PhpOffice\PhpSpreadsheet\Calculation\Logical\Conditional::IFS
-LAMBDA                   | **Not yet Implemented**
-LET                      | **Not yet Implemented**
-MAKEARRAY                | **Not yet Implemented**
-MAP                      | **Not yet Implemented**
+LAMBDA                   | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+LET                      | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+MAKEARRAY                | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+MAP                      | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 NOT                      | \PhpOffice\PhpSpreadsheet\Calculation\Logical\Operations::NOT
 OR                       | \PhpOffice\PhpSpreadsheet\Calculation\Logical\Operations::logicalOr
-REDUCE                   | **Not yet Implemented**
-SCAN                     | **Not yet Implemented**
+REDUCE                   | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+SCAN                     | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 SWITCH                   | \PhpOffice\PhpSpreadsheet\Calculation\Logical\Conditional::statementSwitch
 TRUE                     | \PhpOffice\PhpSpreadsheet\Calculation\Logical\Boolean::TRUE
 XOR                      | \PhpOffice\PhpSpreadsheet\Calculation\Logical\Operations::logicalXor
@@ -238,7 +238,7 @@ XOR                      | \PhpOffice\PhpSpreadsheet\Calculation\Logical\Operati
 Excel Function           | PhpSpreadsheet Function
 -------------------------|--------------------------------------
 ADDRESS                  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Address::cell
-AREAS                    | **Not yet Implemented**
+AREAS                    | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 CHOOSE                   | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Selection::CHOOSE
 CHOOSECOLS               | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\ChooseRowsEtc::chooseCols
 CHOOSEROWS               | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\ChooseRowsEtc::chooseRows
@@ -248,8 +248,8 @@ DROP                     | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Choos
 EXPAND                   | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\ChooseRowsEtc::expand
 FILTER                   | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Filter::filter
 FORMULATEXT              | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Formula::text
-GETPIVOTDATA             | **Not yet Implemented**
-GROUPBY                  | **Not yet Implemented**
+GETPIVOTDATA             | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+GROUPBY                  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 HLOOKUP                  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\HLookup::lookup
 HSTACK                   | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Hstack::hstack
 HYPERLINK                | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Hyperlink::set
@@ -260,7 +260,7 @@ MATCH                    | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Excel
 OFFSET                   | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Offset::OFFSET
 ROW                      | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\RowColumnInformation::ROW
 ROWS                     | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\RowColumnInformation::ROWS
-RTD                      | **Not yet Implemented**
+RTD                      | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 SORT                     | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Sort::sort
 SORTBY                   | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Sort::sortBy
 TAKE                     | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\ChooseRowsEtc::take
@@ -270,8 +270,8 @@ TRANSPOSE                | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Matri
 UNIQUE                   | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Unique::unique
 VLOOKUP                  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\VLookup::lookup
 VSTACK                   | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Vstack::vstack
-XLOOKUP                  | **Not yet Implemented**
-XMATCH                   | **Not yet Implemented**
+XLOOKUP                  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+XMATCH                   | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XMatch::match
 
 ## CATEGORY_MATH_AND_TRIG
 
@@ -282,7 +282,7 @@ ACOS                     | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig\C
 ACOSH                    | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig\Cosine::acosh
 ACOT                     | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig\Cotangent::acot
 ACOTH                    | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig\Cotangent::acoth
-AGGREGATE                | **Not yet Implemented**
+AGGREGATE                | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 ARABIC                   | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Arabic::evaluate
 ASIN                     | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig\Sine::asin
 ASINH                    | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig\Sine::asinh
@@ -301,9 +301,9 @@ COT                      | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig\C
 COTH                     | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig\Cotangent::coth
 CSC                      | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig\Cosecant::csc
 CSCH                     | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig\Cosecant::csch
-DECIMAL                  | **Not yet Implemented**
+DECIMAL                  | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 DEGREES                  | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Angle::toDegrees
-ECMA.CEILING             | **Not yet Implemented**
+ECMA.CEILING             | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 EVEN                     | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Round::even
 EXP                      | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Exp::evaluate
 FACT                     | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Factorial::fact
@@ -313,7 +313,7 @@ FLOOR.MATH               | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Floor:
 FLOOR.PRECISE            | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Floor::precise
 GCD                      | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Gcd::evaluate
 INT                      | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\IntClass::evaluate
-ISO.CEILING              | **Not yet Implemented**
+ISO.CEILING              | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 LCM                      | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Lcm::evaluate
 LN                       | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Logarithms::natural
 LOG                      | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Logarithms::withBase
@@ -336,8 +336,8 @@ RANDARRAY                | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Random
 RANDBETWEEN              | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Random::randBetween
 ROMAN                    | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Roman::evaluate
 ROUND                    | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Round::round
-ROUNDBAHTDOWN            | **Not yet Implemented**
-ROUNDBAHTUP              | **Not yet Implemented**
+ROUNDBAHTDOWN            | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+ROUNDBAHTUP              | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 ROUNDDOWN                | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Round::down
 ROUNDUP                  | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Round::up
 SEC                      | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig\Secant::sec
@@ -361,8 +361,8 @@ SUMXMY2                  | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\SumSqu
 TAN                      | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig\Tangent::tan
 TANH                     | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig\Tangent::tanh
 TRUNC                    | \PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trunc::evaluate
-WRAPCOLS                 | **Not yet Implemented**
-WRAPROWS                 | **Not yet Implemented**
+WRAPCOLS                 | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+WRAPROWS                 | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 
 ## CATEGORY_STATISTICAL
 
@@ -373,7 +373,7 @@ AVERAGE                  | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Ave
 AVERAGEA                 | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Averages::averageA
 AVERAGEIF                | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Conditional::AVERAGEIF
 AVERAGEIFS               | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Conditional::AVERAGEIFS
-BETA.DIST                | **Not yet Implemented**
+BETA.DIST                | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 BETA.INV                 | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Beta::inverse
 BETADIST                 | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Beta::distribution
 BETAINV                  | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Beta::inverse
@@ -391,7 +391,7 @@ CHISQ.TEST               | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Dis
 CHITEST                  | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\ChiSquared::test
 CONFIDENCE               | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Confidence::CONFIDENCE
 CONFIDENCE.NORM          | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Confidence::CONFIDENCE
-CONFIDENCE.T             | **Not yet Implemented**
+CONFIDENCE.T             | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 CORREL                   | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Trends::CORREL
 COUNT                    | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Counts::COUNT
 COUNTA                   | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Counts::COUNTA
@@ -400,28 +400,28 @@ COUNTIF                  | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Con
 COUNTIFS                 | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Conditional::COUNTIFS
 COVAR                    | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Trends::COVAR
 COVARIANCE.P             | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Trends::COVAR
-COVARIANCE.S             | **Not yet Implemented**
+COVARIANCE.S             | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 CRITBINOM                | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Binomial::inverse
 DEVSQ                    | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Deviations::sumSquares
 EXPON.DIST               | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Exponential::distribution
 EXPONDIST                | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Exponential::distribution
 F.DIST                   | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\F::distribution
-F.DIST.RT                | **Not yet Implemented**
-F.INV                    | **Not yet Implemented**
-F.INV.RT                 | **Not yet Implemented**
-F.TEST                   | **Not yet Implemented**
-FDIST                    | **Not yet Implemented**
-FINV                     | **Not yet Implemented**
+F.DIST.RT                | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+F.INV                    | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+F.INV.RT                 | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+F.TEST                   | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+FDIST                    | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+FINV                     | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 FISHER                   | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Fisher::distribution
 FISHERINV                | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Fisher::inverse
 FORECAST                 | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Trends::FORECAST
-FORECAST.ETS             | **Not yet Implemented**
-FORECAST.ETS.CONFINT     | **Not yet Implemented**
-FORECAST.ETS.SEASONALITY | **Not yet Implemented**
-FORECAST.ETS.STAT        | **Not yet Implemented**
+FORECAST.ETS             | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+FORECAST.ETS.CONFINT     | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+FORECAST.ETS.SEASONALITY | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+FORECAST.ETS.STAT        | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 FORECAST.LINEAR          | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Trends::FORECAST
-FREQUENCY                | **Not yet Implemented**
-FTEST                    | **Not yet Implemented**
+FREQUENCY                | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+FTEST                    | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 GAMMA                    | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Gamma::gamma
 GAMMA.DIST               | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Gamma::distribution
 GAMMA.INV                | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Gamma::inverse
@@ -433,7 +433,7 @@ GAUSS                    | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Dis
 GEOMEAN                  | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Averages\Mean::geometric
 GROWTH                   | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Trends::GROWTH
 HARMEAN                  | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Averages\Mean::harmonic
-HYPGEOM.DIST             | **Not yet Implemented**
+HYPGEOM.DIST             | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 HYPGEOMDIST              | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\HyperGeometric::distribution
 INTERCEPT                | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Trends::INTERCEPT
 KURT                     | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Deviations::kurtosis
@@ -448,14 +448,14 @@ MAX                      | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Max
 MAXA                     | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Maximum::maxA
 MAXIFS                   | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Conditional::MAXIFS
 MEDIAN                   | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Averages::median
-MEDIANIF                 | **Not yet Implemented**
+MEDIANIF                 | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 MIN                      | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Minimum::min
 MINA                     | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Minimum::minA
 MINIFS                   | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Conditional::MINIFS
 MODE                     | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Averages::mode
-MODE.MULT                | **Not yet Implemented**
+MODE.MULT                | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 MODE.SNGL                | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Averages::mode
-NEGBINOM.DIST            | **Not yet Implemented**
+NEGBINOM.DIST            | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 NEGBINOMDIST             | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Binomial::negative
 NORM.DIST                | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Normal::distribution
 NORM.INV                 | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Normal::inverse
@@ -467,26 +467,26 @@ NORMSDIST                | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Dis
 NORMSINV                 | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\StandardNormal::inverse
 PEARSON                  | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Trends::CORREL
 PERCENTILE               | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Percentiles::PERCENTILE
-PERCENTILE.EXC           | **Not yet Implemented**
+PERCENTILE.EXC           | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 PERCENTILE.INC           | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Percentiles::PERCENTILE
 PERCENTRANK              | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Percentiles::PERCENTRANK
-PERCENTRANK.EXC          | **Not yet Implemented**
+PERCENTRANK.EXC          | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 PERCENTRANK.INC          | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Percentiles::PERCENTRANK
 PERMUT                   | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Permutations::PERMUT
 PERMUTATIONA             | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Permutations::PERMUTATIONA
-PHI                      | **Not yet Implemented**
+PHI                      | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 POISSON                  | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Poisson::distribution
 POISSON.DIST             | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\Poisson::distribution
-PROB                     | **Not yet Implemented**
+PROB                     | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 QUARTILE                 | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Percentiles::QUARTILE
-QUARTILE.EXC             | **Not yet Implemented**
+QUARTILE.EXC             | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 QUARTILE.INC             | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Percentiles::QUARTILE
 RANK                     | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Percentiles::RANK
-RANK.AVG                 | **Not yet Implemented**
+RANK.AVG                 | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 RANK.EQ                  | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Percentiles::RANK
 RSQ                      | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Trends::RSQ
 SKEW                     | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Deviations::skew
-SKEW.P                   | **Not yet Implemented**
+SKEW.P                   | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 SLOPE                    | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Trends::SLOPE
 SMALL                    | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Size::small
 STANDARDIZE              | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Standardize::execute
@@ -497,17 +497,17 @@ STDEVA                   | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Sta
 STDEVP                   | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\StandardDeviations::STDEVP
 STDEVPA                  | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\StandardDeviations::STDEVPA
 STEYX                    | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Trends::STEYX
-T.DIST                   | **Not yet Implemented**
-T.DIST.2T                | **Not yet Implemented**
-T.DIST.RT                | **Not yet Implemented**
+T.DIST                   | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+T.DIST.2T                | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+T.DIST.RT                | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 T.INV                    | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\StudentT::inverse
-T.INV.2T                 | **Not yet Implemented**
-T.TEST                   | **Not yet Implemented**
+T.INV.2T                 | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+T.TEST                   | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 TDIST                    | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\StudentT::distribution
 TINV                     | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\StudentT::inverse
 TREND                    | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Trends::TREND
 TRIMMEAN                 | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Averages\Mean::trim
-TTEST                    | **Not yet Implemented**
+TTEST                    | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 VAR                      | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Variances::VAR
 VAR.P                    | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Variances::VARP
 VAR.S                    | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Variances::VAR
@@ -524,21 +524,21 @@ ZTEST                    | \PhpOffice\PhpSpreadsheet\Calculation\Statistical\Dis
 Excel Function           | PhpSpreadsheet Function
 -------------------------|--------------------------------------
 ARRAYTOTEXT              | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Text::fromArray
-ASC                      | **Not yet Implemented**
-BAHTTEXT                 | **Not yet Implemented**
+ASC                      | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+BAHTTEXT                 | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 CHAR                     | \PhpOffice\PhpSpreadsheet\Calculation\TextData\CharacterConvert::character
 CLEAN                    | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Trim::nonPrintable
 CODE                     | \PhpOffice\PhpSpreadsheet\Calculation\TextData\CharacterConvert::code
 CONCAT                   | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Concatenate::CONCATENATE
 CONCATENATE              | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Concatenate::actualCONCATENATE
-DBCS                     | **Not yet Implemented**
+DBCS                     | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 DOLLAR                   | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Format::DOLLAR
 EXACT                    | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Text::exact
 FIND                     | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Search::sensitive
 FINDB                    | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Search::sensitive
 FIXED                    | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Format::FIXEDFORMAT
-ISTHAIDIGIT              | **Not yet Implemented**
-JIS                      | **Not yet Implemented**
+ISTHAIDIGIT              | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+JIS                      | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 LEFT                     | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Extract::left
 LEFTB                    | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Extract::left
 LEN                      | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Text::length
@@ -546,9 +546,9 @@ LENB                     | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Text::
 LOWER                    | \PhpOffice\PhpSpreadsheet\Calculation\TextData\CaseConvert::lower
 MID                      | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Extract::mid
 MIDB                     | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Extract::mid
-NUMBERSTRING             | **Not yet Implemented**
+NUMBERSTRING             | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 NUMBERVALUE              | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Format::NUMBERVALUE
-PHONETIC                 | **Not yet Implemented**
+PHONETIC                 | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 PROPER                   | \PhpOffice\PhpSpreadsheet\Calculation\TextData\CaseConvert::proper
 REPLACE                  | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Replace::replace
 REPLACEB                 | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Replace::replace
@@ -564,10 +564,10 @@ TEXTAFTER                | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Extrac
 TEXTBEFORE               | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Extract::before
 TEXTJOIN                 | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Concatenate::TEXTJOIN
 TEXTSPLIT                | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Text::split
-THAIDIGIT                | **Not yet Implemented**
-THAINUMSOUND             | **Not yet Implemented**
-THAINUMSTRING            | **Not yet Implemented**
-THAISTRINGLENGTH         | **Not yet Implemented**
+THAIDIGIT                | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+THAINUMSOUND             | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+THAINUMSTRING            | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
+THAISTRINGLENGTH         | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 TRIM                     | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Trim::spaces
 UNICHAR                  | \PhpOffice\PhpSpreadsheet\Calculation\TextData\CharacterConvert::character
 UNICODE                  | \PhpOffice\PhpSpreadsheet\Calculation\TextData\CharacterConvert::code
@@ -580,7 +580,7 @@ VALUETOTEXT              | \PhpOffice\PhpSpreadsheet\Calculation\TextData\Format
 Excel Function           | PhpSpreadsheet Function
 -------------------------|--------------------------------------
 ENCODEURL                | \PhpOffice\PhpSpreadsheet\Calculation\Web\Service::urlEncode
-FILTERXML                | **Not yet Implemented**
+FILTERXML                | \PhpOffice\PhpSpreadsheet\Calculation\LookupRef\XLookup::lookup
 WEBSERVICE               | \PhpOffice\PhpSpreadsheet\Calculation\Web\Service::webService
 
 ## CATEGORY_UNCATEGORISED

@@ -19,15 +19,15 @@ ACOSH                    | MATH_AND_TRIG         | MathTrig\Trig\Cosine::acosh
 ACOT                     | MATH_AND_TRIG         | MathTrig\Trig\Cotangent::acot
 ACOTH                    | MATH_AND_TRIG         | MathTrig\Trig\Cotangent::acoth
 ADDRESS                  | LOOKUP_AND_REFERENCE  | LookupRef\Address::cell
-AGGREGATE                | MATH_AND_TRIG         | **Not yet Implemented**
+AGGREGATE                | MATH_AND_TRIG         | LookupRef\XLookup::lookup
 AMORDEGRC                | FINANCIAL             | Financial\Amortization::AMORDEGRC
 AMORLINC                 | FINANCIAL             | Financial\Amortization::AMORLINC
 ANCHORARRAY              | MICROSOFT_INTERNAL    | Internal\ExcelArrayPseudoFunctions::anchorArray
 AND                      | LOGICAL               | Logical\Operations::logicalAnd
 ARABIC                   | MATH_AND_TRIG         | MathTrig\Arabic::evaluate
-AREAS                    | LOOKUP_AND_REFERENCE  | **Not yet Implemented**
+AREAS                    | LOOKUP_AND_REFERENCE  | LookupRef\XLookup::lookup
 ARRAYTOTEXT              | TEXT_AND_DATA         | TextData\Text::fromArray
-ASC                      | TEXT_AND_DATA         | **Not yet Implemented**
+ASC                      | TEXT_AND_DATA         | LookupRef\XLookup::lookup
 ASIN                     | MATH_AND_TRIG         | MathTrig\Trig\Sine::asin
 ASINH                    | MATH_AND_TRIG         | MathTrig\Trig\Sine::asinh
 ATAN                     | MATH_AND_TRIG         | MathTrig\Trig\Tangent::atan
@@ -43,13 +43,13 @@ AVERAGEIFS               | STATISTICAL           | Statistical\Conditional::AVER
 
 Excel Function           | Category              | PhpSpreadsheet Function
 -------------------------|-----------------------|--------------------------------------
-BAHTTEXT                 | TEXT_AND_DATA         | **Not yet Implemented**
+BAHTTEXT                 | TEXT_AND_DATA         | LookupRef\XLookup::lookup
 BASE                     | MATH_AND_TRIG         | MathTrig\Base::evaluate
 BESSELI                  | ENGINEERING           | Engineering\BesselI::BESSELI
 BESSELJ                  | ENGINEERING           | Engineering\BesselJ::BESSELJ
 BESSELK                  | ENGINEERING           | Engineering\BesselK::BESSELK
 BESSELY                  | ENGINEERING           | Engineering\BesselY::BESSELY
-BETA.DIST                | STATISTICAL           | **Not yet Implemented**
+BETA.DIST                | STATISTICAL           | LookupRef\XLookup::lookup
 BETA.INV                 | STATISTICAL           | Statistical\Distributions\Beta::inverse
 BETADIST                 | STATISTICAL           | Statistical\Distributions\Beta::distribution
 BETAINV                  | STATISTICAL           | Statistical\Distributions\Beta::inverse
@@ -65,8 +65,8 @@ BITLSHIFT                | ENGINEERING           | Engineering\BitWise::BITLSHIF
 BITOR                    | ENGINEERING           | Engineering\BitWise::BITOR
 BITRSHIFT                | ENGINEERING           | Engineering\BitWise::BITRSHIFT
 BITXOR                   | ENGINEERING           | Engineering\BitWise::BITXOR
-BYCOL                    | LOGICAL               | **Not yet Implemented**
-BYROW                    | LOGICAL               | **Not yet Implemented**
+BYCOL                    | LOGICAL               | LookupRef\XLookup::lookup
+BYROW                    | LOGICAL               | LookupRef\XLookup::lookup
 
 ## C
 
@@ -75,7 +75,7 @@ Excel Function           | Category              | PhpSpreadsheet Function
 CEILING                  | MATH_AND_TRIG         | MathTrig\Ceiling::ceiling
 CEILING.MATH             | MATH_AND_TRIG         | MathTrig\Ceiling::math
 CEILING.PRECISE          | MATH_AND_TRIG         | MathTrig\Ceiling::precise
-CELL                     | INFORMATION           | **Not yet Implemented**
+CELL                     | INFORMATION           | LookupRef\XLookup::lookup
 CHAR                     | TEXT_AND_DATA         | TextData\CharacterConvert::character
 CHIDIST                  | STATISTICAL           | Statistical\Distributions\ChiSquared::distributionRightTail
 CHIINV                   | STATISTICAL           | Statistical\Distributions\ChiSquared::inverseRightTail
@@ -99,7 +99,7 @@ CONCAT                   | TEXT_AND_DATA         | TextData\Concatenate::CONCATE
 CONCATENATE              | TEXT_AND_DATA         | TextData\Concatenate::actualCONCATENATE
 CONFIDENCE               | STATISTICAL           | Statistical\Confidence::CONFIDENCE
 CONFIDENCE.NORM          | STATISTICAL           | Statistical\Confidence::CONFIDENCE
-CONFIDENCE.T             | STATISTICAL           | **Not yet Implemented**
+CONFIDENCE.T             | STATISTICAL           | LookupRef\XLookup::lookup
 CONVERT                  | ENGINEERING           | Engineering\ConvertUOM::CONVERT
 CORREL                   | STATISTICAL           | Statistical\Trends::CORREL
 COS                      | MATH_AND_TRIG         | MathTrig\Trig\Cosine::cos
@@ -119,17 +119,17 @@ COUPNUM                  | FINANCIAL             | Financial\Coupons::COUPNUM
 COUPPCD                  | FINANCIAL             | Financial\Coupons::COUPPCD
 COVAR                    | STATISTICAL           | Statistical\Trends::COVAR
 COVARIANCE.P             | STATISTICAL           | Statistical\Trends::COVAR
-COVARIANCE.S             | STATISTICAL           | **Not yet Implemented**
+COVARIANCE.S             | STATISTICAL           | LookupRef\XLookup::lookup
 CRITBINOM                | STATISTICAL           | Statistical\Distributions\Binomial::inverse
 CSC                      | MATH_AND_TRIG         | MathTrig\Trig\Cosecant::csc
 CSCH                     | MATH_AND_TRIG         | MathTrig\Trig\Cosecant::csch
-CUBEKPIMEMBER            | CUBE                  | **Not yet Implemented**
-CUBEMEMBER               | CUBE                  | **Not yet Implemented**
-CUBEMEMBERPROPERTY       | CUBE                  | **Not yet Implemented**
-CUBERANKEDMEMBER         | CUBE                  | **Not yet Implemented**
-CUBESET                  | CUBE                  | **Not yet Implemented**
-CUBESETCOUNT             | CUBE                  | **Not yet Implemented**
-CUBEVALUE                | CUBE                  | **Not yet Implemented**
+CUBEKPIMEMBER            | CUBE                  | LookupRef\XLookup::lookup
+CUBEMEMBER               | CUBE                  | LookupRef\XLookup::lookup
+CUBEMEMBERPROPERTY       | CUBE                  | LookupRef\XLookup::lookup
+CUBERANKEDMEMBER         | CUBE                  | LookupRef\XLookup::lookup
+CUBESET                  | CUBE                  | LookupRef\XLookup::lookup
+CUBESETCOUNT             | CUBE                  | LookupRef\XLookup::lookup
+CUBEVALUE                | CUBE                  | LookupRef\XLookup::lookup
 CUMIPMT                  | FINANCIAL             | Financial\CashFlow\Constant\Periodic\Cumulative::interest
 CUMPRINC                 | FINANCIAL             | Financial\CashFlow\Constant\Periodic\Cumulative::principal
 
@@ -139,21 +139,21 @@ Excel Function           | Category              | PhpSpreadsheet Function
 -------------------------|-----------------------|--------------------------------------
 DATE                     | DATE_AND_TIME         | DateTimeExcel\Date::fromYMD
 DATEDIF                  | DATE_AND_TIME         | DateTimeExcel\Difference::interval
-DATESTRING               | DATE_AND_TIME         | **Not yet Implemented**
+DATESTRING               | DATE_AND_TIME         | LookupRef\XLookup::lookup
 DATEVALUE                | DATE_AND_TIME         | DateTimeExcel\DateValue::fromString
 DAVERAGE                 | DATABASE              | Database\DAverage::evaluate
 DAY                      | DATE_AND_TIME         | DateTimeExcel\DateParts::day
 DAYS                     | DATE_AND_TIME         | DateTimeExcel\Days::between
 DAYS360                  | DATE_AND_TIME         | DateTimeExcel\Days360::between
 DB                       | FINANCIAL             | Financial\Depreciation::DB
-DBCS                     | TEXT_AND_DATA         | **Not yet Implemented**
+DBCS                     | TEXT_AND_DATA         | LookupRef\XLookup::lookup
 DCOUNT                   | DATABASE              | Database\DCount::evaluate
 DCOUNTA                  | DATABASE              | Database\DCountA::evaluate
 DDB                      | FINANCIAL             | Financial\Depreciation::DDB
 DEC2BIN                  | ENGINEERING           | Engineering\ConvertDecimal::toBinary
 DEC2HEX                  | ENGINEERING           | Engineering\ConvertDecimal::toHex
 DEC2OCT                  | ENGINEERING           | Engineering\ConvertDecimal::toOctal
-DECIMAL                  | MATH_AND_TRIG         | **Not yet Implemented**
+DECIMAL                  | MATH_AND_TRIG         | LookupRef\XLookup::lookup
 DEGREES                  | MATH_AND_TRIG         | MathTrig\Angle::toDegrees
 DELTA                    | ENGINEERING           | Engineering\Compare::DELTA
 DEVSQ                    | STATISTICAL           | Statistical\Deviations::sumSquares
@@ -169,7 +169,7 @@ DROP                     | LOOKUP_AND_REFERENCE  | LookupRef\ChooseRowsEtc::drop
 DSTDEV                   | DATABASE              | Database\DStDev::evaluate
 DSTDEVP                  | DATABASE              | Database\DStDevP::evaluate
 DSUM                     | DATABASE              | Database\DSum::evaluate
-DURATION                 | FINANCIAL             | **Not yet Implemented**
+DURATION                 | FINANCIAL             | LookupRef\XLookup::lookup
 DVAR                     | DATABASE              | Database\DVar::evaluate
 DVARP                    | DATABASE              | Database\DVarP::evaluate
 
@@ -177,7 +177,7 @@ DVARP                    | DATABASE              | Database\DVarP::evaluate
 
 Excel Function           | Category              | PhpSpreadsheet Function
 -------------------------|-----------------------|--------------------------------------
-ECMA.CEILING             | MATH_AND_TRIG         | **Not yet Implemented**
+ECMA.CEILING             | MATH_AND_TRIG         | LookupRef\XLookup::lookup
 EDATE                    | DATE_AND_TIME         | DateTimeExcel\Month::adjust
 EFFECT                   | FINANCIAL             | Financial\InterestRate::effective
 ENCODEURL                | WEB                   | Web\Service::urlEncode
@@ -199,19 +199,19 @@ EXPONDIST                | STATISTICAL           | Statistical\Distributions\Exp
 Excel Function           | Category              | PhpSpreadsheet Function
 -------------------------|-----------------------|--------------------------------------
 F.DIST                   | STATISTICAL           | Statistical\Distributions\F::distribution
-F.DIST.RT                | STATISTICAL           | **Not yet Implemented**
-F.INV                    | STATISTICAL           | **Not yet Implemented**
-F.INV.RT                 | STATISTICAL           | **Not yet Implemented**
-F.TEST                   | STATISTICAL           | **Not yet Implemented**
+F.DIST.RT                | STATISTICAL           | LookupRef\XLookup::lookup
+F.INV                    | STATISTICAL           | LookupRef\XLookup::lookup
+F.INV.RT                 | STATISTICAL           | LookupRef\XLookup::lookup
+F.TEST                   | STATISTICAL           | LookupRef\XLookup::lookup
 FACT                     | MATH_AND_TRIG         | MathTrig\Factorial::fact
 FACTDOUBLE               | MATH_AND_TRIG         | MathTrig\Factorial::factDouble
 FALSE                    | LOGICAL               | Logical\Boolean::FALSE
-FDIST                    | STATISTICAL           | **Not yet Implemented**
+FDIST                    | STATISTICAL           | LookupRef\XLookup::lookup
 FILTER                   | LOOKUP_AND_REFERENCE  | LookupRef\Filter::filter
-FILTERXML                | WEB                   | **Not yet Implemented**
+FILTERXML                | WEB                   | LookupRef\XLookup::lookup
 FIND                     | TEXT_AND_DATA         | TextData\Search::sensitive
 FINDB                    | TEXT_AND_DATA         | TextData\Search::sensitive
-FINV                     | STATISTICAL           | **Not yet Implemented**
+FINV                     | STATISTICAL           | LookupRef\XLookup::lookup
 FISHER                   | STATISTICAL           | Statistical\Distributions\Fisher::distribution
 FISHERINV                | STATISTICAL           | Statistical\Distributions\Fisher::inverse
 FIXED                    | TEXT_AND_DATA         | TextData\Format::FIXEDFORMAT
@@ -219,14 +219,14 @@ FLOOR                    | MATH_AND_TRIG         | MathTrig\Floor::floor
 FLOOR.MATH               | MATH_AND_TRIG         | MathTrig\Floor::math
 FLOOR.PRECISE            | MATH_AND_TRIG         | MathTrig\Floor::precise
 FORECAST                 | STATISTICAL           | Statistical\Trends::FORECAST
-FORECAST.ETS             | STATISTICAL           | **Not yet Implemented**
-FORECAST.ETS.CONFINT     | STATISTICAL           | **Not yet Implemented**
-FORECAST.ETS.SEASONALITY | STATISTICAL           | **Not yet Implemented**
-FORECAST.ETS.STAT        | STATISTICAL           | **Not yet Implemented**
+FORECAST.ETS             | STATISTICAL           | LookupRef\XLookup::lookup
+FORECAST.ETS.CONFINT     | STATISTICAL           | LookupRef\XLookup::lookup
+FORECAST.ETS.SEASONALITY | STATISTICAL           | LookupRef\XLookup::lookup
+FORECAST.ETS.STAT        | STATISTICAL           | LookupRef\XLookup::lookup
 FORECAST.LINEAR          | STATISTICAL           | Statistical\Trends::FORECAST
 FORMULATEXT              | LOOKUP_AND_REFERENCE  | LookupRef\Formula::text
-FREQUENCY                | STATISTICAL           | **Not yet Implemented**
-FTEST                    | STATISTICAL           | **Not yet Implemented**
+FREQUENCY                | STATISTICAL           | LookupRef\XLookup::lookup
+FTEST                    | STATISTICAL           | LookupRef\XLookup::lookup
 FV                       | FINANCIAL             | Financial\CashFlow\Constant\Periodic::futureValue
 FVSCHEDULE               | FINANCIAL             | Financial\CashFlow\Single::futureValue
 
@@ -245,8 +245,8 @@ GAUSS                    | STATISTICAL           | Statistical\Distributions\Sta
 GCD                      | MATH_AND_TRIG         | MathTrig\Gcd::evaluate
 GEOMEAN                  | STATISTICAL           | Statistical\Averages\Mean::geometric
 GESTEP                   | ENGINEERING           | Engineering\Compare::GESTEP
-GETPIVOTDATA             | LOOKUP_AND_REFERENCE  | **Not yet Implemented**
-GROUPBY                  | LOOKUP_AND_REFERENCE  | **Not yet Implemented**
+GETPIVOTDATA             | LOOKUP_AND_REFERENCE  | LookupRef\XLookup::lookup
+GROUPBY                  | LOOKUP_AND_REFERENCE  | LookupRef\XLookup::lookup
 GROWTH                   | STATISTICAL           | Statistical\Trends::GROWTH
 
 ## H
@@ -261,7 +261,7 @@ HLOOKUP                  | LOOKUP_AND_REFERENCE  | LookupRef\HLookup::lookup
 HOUR                     | DATE_AND_TIME         | DateTimeExcel\TimeParts::hour
 HSTACK                   | LOOKUP_AND_REFERENCE  | LookupRef\Hstack::hstack
 HYPERLINK                | LOOKUP_AND_REFERENCE  | LookupRef\Hyperlink::set
-HYPGEOM.DIST             | STATISTICAL           | **Not yet Implemented**
+HYPGEOM.DIST             | STATISTICAL           | LookupRef\XLookup::lookup
 HYPGEOMDIST              | STATISTICAL           | Statistical\Distributions\HyperGeometric::distribution
 
 ## I
@@ -299,7 +299,7 @@ IMSUM                    | ENGINEERING           | Engineering\ComplexOperations
 IMTAN                    | ENGINEERING           | Engineering\ComplexFunctions::IMTAN
 INDEX                    | LOOKUP_AND_REFERENCE  | LookupRef\Matrix::index
 INDIRECT                 | LOOKUP_AND_REFERENCE  | LookupRef\Indirect::INDIRECT
-INFO                     | INFORMATION           | **Not yet Implemented**
+INFO                     | INFORMATION           | LookupRef\XLookup::lookup
 INT                      | MATH_AND_TRIG         | MathTrig\IntClass::evaluate
 INTERCEPT                | STATISTICAL           | Statistical\Trends::INTERCEPT
 INTRATE                  | FINANCIAL             | Financial\Securities\Rates::interest
@@ -314,20 +314,20 @@ ISLOGICAL                | INFORMATION           | Information\Value::isLogical
 ISNA                     | INFORMATION           | Information\ErrorValue::isNa
 ISNONTEXT                | INFORMATION           | Information\Value::isNonText
 ISNUMBER                 | INFORMATION           | Information\Value::isNumber
-ISO.CEILING              | MATH_AND_TRIG         | **Not yet Implemented**
+ISO.CEILING              | MATH_AND_TRIG         | LookupRef\XLookup::lookup
 ISODD                    | INFORMATION           | Information\Value::isOdd
-ISOMITTED                | INFORMATION           | **Not yet Implemented**
+ISOMITTED                | INFORMATION           | LookupRef\XLookup::lookup
 ISOWEEKNUM               | DATE_AND_TIME         | DateTimeExcel\Week::isoWeekNumber
 ISPMT                    | FINANCIAL             | Financial\CashFlow\Constant\Periodic\Interest::schedulePayment
 ISREF                    | INFORMATION           | Information\Value::isRef
 ISTEXT                   | INFORMATION           | Information\Value::isText
-ISTHAIDIGIT              | TEXT_AND_DATA         | **Not yet Implemented**
+ISTHAIDIGIT              | TEXT_AND_DATA         | LookupRef\XLookup::lookup
 
 ## J
 
 Excel Function           | Category              | PhpSpreadsheet Function
 -------------------------|-----------------------|--------------------------------------
-JIS                      | TEXT_AND_DATA         | **Not yet Implemented**
+JIS                      | TEXT_AND_DATA         | LookupRef\XLookup::lookup
 
 ## K
 
@@ -339,14 +339,14 @@ KURT                     | STATISTICAL           | Statistical\Deviations::kurto
 
 Excel Function           | Category              | PhpSpreadsheet Function
 -------------------------|-----------------------|--------------------------------------
-LAMBDA                   | LOGICAL               | **Not yet Implemented**
+LAMBDA                   | LOGICAL               | LookupRef\XLookup::lookup
 LARGE                    | STATISTICAL           | Statistical\Size::large
 LCM                      | MATH_AND_TRIG         | MathTrig\Lcm::evaluate
 LEFT                     | TEXT_AND_DATA         | TextData\Extract::left
 LEFTB                    | TEXT_AND_DATA         | TextData\Extract::left
 LEN                      | TEXT_AND_DATA         | TextData\Text::length
 LENB                     | TEXT_AND_DATA         | TextData\Text::length
-LET                      | LOGICAL               | **Not yet Implemented**
+LET                      | LOGICAL               | LookupRef\XLookup::lookup
 LINEST                   | STATISTICAL           | Statistical\Trends::LINEST
 LN                       | MATH_AND_TRIG         | MathTrig\Logarithms::natural
 LOG                      | MATH_AND_TRIG         | MathTrig\Logarithms::withBase
@@ -363,16 +363,16 @@ LOWER                    | TEXT_AND_DATA         | TextData\CaseConvert::lower
 
 Excel Function           | Category              | PhpSpreadsheet Function
 -------------------------|-----------------------|--------------------------------------
-MAKEARRAY                | LOGICAL               | **Not yet Implemented**
-MAP                      | LOGICAL               | **Not yet Implemented**
+MAKEARRAY                | LOGICAL               | LookupRef\XLookup::lookup
+MAP                      | LOGICAL               | LookupRef\XLookup::lookup
 MATCH                    | LOOKUP_AND_REFERENCE  | LookupRef\ExcelMatch::MATCH
 MAX                      | STATISTICAL           | Statistical\Maximum::max
 MAXA                     | STATISTICAL           | Statistical\Maximum::maxA
 MAXIFS                   | STATISTICAL           | Statistical\Conditional::MAXIFS
 MDETERM                  | MATH_AND_TRIG         | MathTrig\MatrixFunctions::determinant
-MDURATION                | FINANCIAL             | **Not yet Implemented**
+MDURATION                | FINANCIAL             | LookupRef\XLookup::lookup
 MEDIAN                   | STATISTICAL           | Statistical\Averages::median
-MEDIANIF                 | STATISTICAL           | **Not yet Implemented**
+MEDIANIF                 | STATISTICAL           | LookupRef\XLookup::lookup
 MID                      | TEXT_AND_DATA         | TextData\Extract::mid
 MIDB                     | TEXT_AND_DATA         | TextData\Extract::mid
 MIN                      | STATISTICAL           | Statistical\Minimum::min
@@ -384,7 +384,7 @@ MIRR                     | FINANCIAL             | Financial\CashFlow\Variable\P
 MMULT                    | MATH_AND_TRIG         | MathTrig\MatrixFunctions::multiply
 MOD                      | MATH_AND_TRIG         | MathTrig\Operations::mod
 MODE                     | STATISTICAL           | Statistical\Averages::mode
-MODE.MULT                | STATISTICAL           | **Not yet Implemented**
+MODE.MULT                | STATISTICAL           | LookupRef\XLookup::lookup
 MODE.SNGL                | STATISTICAL           | Statistical\Averages::mode
 MONTH                    | DATE_AND_TIME         | DateTimeExcel\DateParts::month
 MROUND                   | MATH_AND_TRIG         | MathTrig\Round::multiple
@@ -397,10 +397,10 @@ Excel Function           | Category              | PhpSpreadsheet Function
 -------------------------|-----------------------|--------------------------------------
 N                        | INFORMATION           | Information\Value::asNumber
 NA                       | INFORMATION           | Information\ExcelError::NA
-NEGBINOM.DIST            | STATISTICAL           | **Not yet Implemented**
+NEGBINOM.DIST            | STATISTICAL           | LookupRef\XLookup::lookup
 NEGBINOMDIST             | STATISTICAL           | Statistical\Distributions\Binomial::negative
 NETWORKDAYS              | DATE_AND_TIME         | DateTimeExcel\NetworkDays::count
-NETWORKDAYS.INTL         | DATE_AND_TIME         | **Not yet Implemented**
+NETWORKDAYS.INTL         | DATE_AND_TIME         | LookupRef\XLookup::lookup
 NOMINAL                  | FINANCIAL             | Financial\InterestRate::nominal
 NORM.DIST                | STATISTICAL           | Statistical\Distributions\Normal::distribution
 NORM.INV                 | STATISTICAL           | Statistical\Distributions\Normal::inverse
@@ -414,7 +414,7 @@ NOT                      | LOGICAL               | Logical\Operations::NOT
 NOW                      | DATE_AND_TIME         | DateTimeExcel\Current::now
 NPER                     | FINANCIAL             | Financial\CashFlow\Constant\Periodic::periods
 NPV                      | FINANCIAL             | Financial\CashFlow\Variable\Periodic::presentValue
-NUMBERSTRING             | TEXT_AND_DATA         | **Not yet Implemented**
+NUMBERSTRING             | TEXT_AND_DATA         | LookupRef\XLookup::lookup
 NUMBERVALUE              | TEXT_AND_DATA         | TextData\Format::NUMBERVALUE
 
 ## O
@@ -425,10 +425,10 @@ OCT2BIN                  | ENGINEERING           | Engineering\ConvertOctal::toB
 OCT2DEC                  | ENGINEERING           | Engineering\ConvertOctal::toDecimal
 OCT2HEX                  | ENGINEERING           | Engineering\ConvertOctal::toHex
 ODD                      | MATH_AND_TRIG         | MathTrig\Round::odd
-ODDFPRICE                | FINANCIAL             | **Not yet Implemented**
-ODDFYIELD                | FINANCIAL             | **Not yet Implemented**
-ODDLPRICE                | FINANCIAL             | **Not yet Implemented**
-ODDLYIELD                | FINANCIAL             | **Not yet Implemented**
+ODDFPRICE                | FINANCIAL             | LookupRef\XLookup::lookup
+ODDFYIELD                | FINANCIAL             | LookupRef\XLookup::lookup
+ODDLPRICE                | FINANCIAL             | LookupRef\XLookup::lookup
+ODDLYIELD                | FINANCIAL             | LookupRef\XLookup::lookup
 OFFSET                   | LOOKUP_AND_REFERENCE  | LookupRef\Offset::OFFSET
 OR                       | LOGICAL               | Logical\Operations::logicalOr
 
@@ -439,15 +439,15 @@ Excel Function           | Category              | PhpSpreadsheet Function
 PDURATION                | FINANCIAL             | Financial\CashFlow\Single::periods
 PEARSON                  | STATISTICAL           | Statistical\Trends::CORREL
 PERCENTILE               | STATISTICAL           | Statistical\Percentiles::PERCENTILE
-PERCENTILE.EXC           | STATISTICAL           | **Not yet Implemented**
+PERCENTILE.EXC           | STATISTICAL           | LookupRef\XLookup::lookup
 PERCENTILE.INC           | STATISTICAL           | Statistical\Percentiles::PERCENTILE
 PERCENTRANK              | STATISTICAL           | Statistical\Percentiles::PERCENTRANK
-PERCENTRANK.EXC          | STATISTICAL           | **Not yet Implemented**
+PERCENTRANK.EXC          | STATISTICAL           | LookupRef\XLookup::lookup
 PERCENTRANK.INC          | STATISTICAL           | Statistical\Percentiles::PERCENTRANK
 PERMUT                   | STATISTICAL           | Statistical\Permutations::PERMUT
 PERMUTATIONA             | STATISTICAL           | Statistical\Permutations::PERMUTATIONA
-PHI                      | STATISTICAL           | **Not yet Implemented**
-PHONETIC                 | TEXT_AND_DATA         | **Not yet Implemented**
+PHI                      | STATISTICAL           | LookupRef\XLookup::lookup
+PHONETIC                 | TEXT_AND_DATA         | LookupRef\XLookup::lookup
 PI                       | MATH_AND_TRIG         | pi
 PMT                      | FINANCIAL             | Financial\CashFlow\Constant\Periodic\Payments::annuity
 POISSON                  | STATISTICAL           | Statistical\Distributions\Poisson::distribution
@@ -457,7 +457,7 @@ PPMT                     | FINANCIAL             | Financial\CashFlow\Constant\P
 PRICE                    | FINANCIAL             | Financial\Securities\Price::price
 PRICEDISC                | FINANCIAL             | Financial\Securities\Price::priceDiscounted
 PRICEMAT                 | FINANCIAL             | Financial\Securities\Price::priceAtMaturity
-PROB                     | STATISTICAL           | **Not yet Implemented**
+PROB                     | STATISTICAL           | LookupRef\XLookup::lookup
 PRODUCT                  | MATH_AND_TRIG         | MathTrig\Operations::product
 PROPER                   | TEXT_AND_DATA         | TextData\CaseConvert::proper
 PV                       | FINANCIAL             | Financial\CashFlow\Constant\Periodic::presentValue
@@ -467,7 +467,7 @@ PV                       | FINANCIAL             | Financial\CashFlow\Constant\P
 Excel Function           | Category              | PhpSpreadsheet Function
 -------------------------|-----------------------|--------------------------------------
 QUARTILE                 | STATISTICAL           | Statistical\Percentiles::QUARTILE
-QUARTILE.EXC             | STATISTICAL           | **Not yet Implemented**
+QUARTILE.EXC             | STATISTICAL           | LookupRef\XLookup::lookup
 QUARTILE.INC             | STATISTICAL           | Statistical\Percentiles::QUARTILE
 QUOTIENT                 | MATH_AND_TRIG         | MathTrig\Operations::quotient
 
@@ -480,11 +480,11 @@ RAND                     | MATH_AND_TRIG         | MathTrig\Random::rand
 RANDARRAY                | MATH_AND_TRIG         | MathTrig\Random::randArray
 RANDBETWEEN              | MATH_AND_TRIG         | MathTrig\Random::randBetween
 RANK                     | STATISTICAL           | Statistical\Percentiles::RANK
-RANK.AVG                 | STATISTICAL           | **Not yet Implemented**
+RANK.AVG                 | STATISTICAL           | LookupRef\XLookup::lookup
 RANK.EQ                  | STATISTICAL           | Statistical\Percentiles::RANK
 RATE                     | FINANCIAL             | Financial\CashFlow\Constant\Periodic\Interest::rate
 RECEIVED                 | FINANCIAL             | Financial\Securities\Price::received
-REDUCE                   | LOGICAL               | **Not yet Implemented**
+REDUCE                   | LOGICAL               | LookupRef\XLookup::lookup
 REPLACE                  | TEXT_AND_DATA         | TextData\Replace::replace
 REPLACEB                 | TEXT_AND_DATA         | TextData\Replace::replace
 REPT                     | TEXT_AND_DATA         | TextData\Concatenate::builtinREPT
@@ -492,21 +492,21 @@ RIGHT                    | TEXT_AND_DATA         | TextData\Extract::right
 RIGHTB                   | TEXT_AND_DATA         | TextData\Extract::right
 ROMAN                    | MATH_AND_TRIG         | MathTrig\Roman::evaluate
 ROUND                    | MATH_AND_TRIG         | MathTrig\Round::round
-ROUNDBAHTDOWN            | MATH_AND_TRIG         | **Not yet Implemented**
-ROUNDBAHTUP              | MATH_AND_TRIG         | **Not yet Implemented**
+ROUNDBAHTDOWN            | MATH_AND_TRIG         | LookupRef\XLookup::lookup
+ROUNDBAHTUP              | MATH_AND_TRIG         | LookupRef\XLookup::lookup
 ROUNDDOWN                | MATH_AND_TRIG         | MathTrig\Round::down
 ROUNDUP                  | MATH_AND_TRIG         | MathTrig\Round::up
 ROW                      | LOOKUP_AND_REFERENCE  | LookupRef\RowColumnInformation::ROW
 ROWS                     | LOOKUP_AND_REFERENCE  | LookupRef\RowColumnInformation::ROWS
 RRI                      | FINANCIAL             | Financial\CashFlow\Single::interestRate
 RSQ                      | STATISTICAL           | Statistical\Trends::RSQ
-RTD                      | LOOKUP_AND_REFERENCE  | **Not yet Implemented**
+RTD                      | LOOKUP_AND_REFERENCE  | LookupRef\XLookup::lookup
 
 ## S
 
 Excel Function           | Category              | PhpSpreadsheet Function
 -------------------------|-----------------------|--------------------------------------
-SCAN                     | LOGICAL               | **Not yet Implemented**
+SCAN                     | LOGICAL               | LookupRef\XLookup::lookup
 SEARCH                   | TEXT_AND_DATA         | TextData\Search::insensitive
 SEARCHB                  | TEXT_AND_DATA         | TextData\Search::insensitive
 SEC                      | MATH_AND_TRIG         | MathTrig\Trig\Secant::sec
@@ -514,14 +514,14 @@ SECH                     | MATH_AND_TRIG         | MathTrig\Trig\Secant::sech
 SECOND                   | DATE_AND_TIME         | DateTimeExcel\TimeParts::second
 SEQUENCE                 | MATH_AND_TRIG         | MathTrig\MatrixFunctions::sequence
 SERIESSUM                | MATH_AND_TRIG         | MathTrig\SeriesSum::evaluate
-SHEET                    | INFORMATION           | **Not yet Implemented**
-SHEETS                   | INFORMATION           | **Not yet Implemented**
+SHEET                    | INFORMATION           | LookupRef\XLookup::lookup
+SHEETS                   | INFORMATION           | LookupRef\XLookup::lookup
 SIGN                     | MATH_AND_TRIG         | MathTrig\Sign::evaluate
 SIN                      | MATH_AND_TRIG         | MathTrig\Trig\Sine::sin
 SINGLE                   | MICROSOFT_INTERNAL    | Internal\ExcelArrayPseudoFunctions::single
 SINH                     | MATH_AND_TRIG         | MathTrig\Trig\Sine::sinh
 SKEW                     | STATISTICAL           | Statistical\Deviations::skew
-SKEW.P                   | STATISTICAL           | **Not yet Implemented**
+SKEW.P                   | STATISTICAL           | LookupRef\XLookup::lookup
 SLN                      | FINANCIAL             | Financial\Depreciation::SLN
 SLOPE                    | STATISTICAL           | Statistical\Trends::SLOPE
 SMALL                    | STATISTICAL           | Statistical\Size::small
@@ -555,12 +555,12 @@ SYD                      | FINANCIAL             | Financial\Depreciation::SYD
 Excel Function           | Category              | PhpSpreadsheet Function
 -------------------------|-----------------------|--------------------------------------
 T                        | TEXT_AND_DATA         | TextData\Text::test
-T.DIST                   | STATISTICAL           | **Not yet Implemented**
-T.DIST.2T                | STATISTICAL           | **Not yet Implemented**
-T.DIST.RT                | STATISTICAL           | **Not yet Implemented**
+T.DIST                   | STATISTICAL           | LookupRef\XLookup::lookup
+T.DIST.2T                | STATISTICAL           | LookupRef\XLookup::lookup
+T.DIST.RT                | STATISTICAL           | LookupRef\XLookup::lookup
 T.INV                    | STATISTICAL           | Statistical\Distributions\StudentT::inverse
-T.INV.2T                 | STATISTICAL           | **Not yet Implemented**
-T.TEST                   | STATISTICAL           | **Not yet Implemented**
+T.INV.2T                 | STATISTICAL           | LookupRef\XLookup::lookup
+T.TEST                   | STATISTICAL           | LookupRef\XLookup::lookup
 TAKE                     | LOOKUP_AND_REFERENCE  | LookupRef\ChooseRowsEtc::take
 TAN                      | MATH_AND_TRIG         | MathTrig\Trig\Tangent::tan
 TANH                     | MATH_AND_TRIG         | MathTrig\Trig\Tangent::tanh
@@ -573,13 +573,13 @@ TEXTAFTER                | TEXT_AND_DATA         | TextData\Extract::after
 TEXTBEFORE               | TEXT_AND_DATA         | TextData\Extract::before
 TEXTJOIN                 | TEXT_AND_DATA         | TextData\Concatenate::TEXTJOIN
 TEXTSPLIT                | TEXT_AND_DATA         | TextData\Text::split
-THAIDAYOFWEEK            | DATE_AND_TIME         | **Not yet Implemented**
-THAIDIGIT                | TEXT_AND_DATA         | **Not yet Implemented**
-THAIMONTHOFYEAR          | DATE_AND_TIME         | **Not yet Implemented**
-THAINUMSOUND             | TEXT_AND_DATA         | **Not yet Implemented**
-THAINUMSTRING            | TEXT_AND_DATA         | **Not yet Implemented**
-THAISTRINGLENGTH         | TEXT_AND_DATA         | **Not yet Implemented**
-THAIYEAR                 | DATE_AND_TIME         | **Not yet Implemented**
+THAIDAYOFWEEK            | DATE_AND_TIME         | LookupRef\XLookup::lookup
+THAIDIGIT                | TEXT_AND_DATA         | LookupRef\XLookup::lookup
+THAIMONTHOFYEAR          | DATE_AND_TIME         | LookupRef\XLookup::lookup
+THAINUMSOUND             | TEXT_AND_DATA         | LookupRef\XLookup::lookup
+THAINUMSTRING            | TEXT_AND_DATA         | LookupRef\XLookup::lookup
+THAISTRINGLENGTH         | TEXT_AND_DATA         | LookupRef\XLookup::lookup
+THAIYEAR                 | DATE_AND_TIME         | LookupRef\XLookup::lookup
 TIME                     | DATE_AND_TIME         | DateTimeExcel\Time::fromHMS
 TIMEVALUE                | DATE_AND_TIME         | DateTimeExcel\TimeValue::fromString
 TINV                     | STATISTICAL           | Statistical\Distributions\StudentT::inverse
@@ -592,7 +592,7 @@ TRIM                     | TEXT_AND_DATA         | TextData\Trim::spaces
 TRIMMEAN                 | STATISTICAL           | Statistical\Averages\Mean::trim
 TRUE                     | LOGICAL               | Logical\Boolean::TRUE
 TRUNC                    | MATH_AND_TRIG         | MathTrig\Trunc::evaluate
-TTEST                    | STATISTICAL           | **Not yet Implemented**
+TTEST                    | STATISTICAL           | LookupRef\XLookup::lookup
 TYPE                     | INFORMATION           | Information\Value::type
 
 ## U
@@ -617,7 +617,7 @@ VAR.S                    | STATISTICAL           | Statistical\Variances::VAR
 VARA                     | STATISTICAL           | Statistical\Variances::VARA
 VARP                     | STATISTICAL           | Statistical\Variances::VARP
 VARPA                    | STATISTICAL           | Statistical\Variances::VARPA
-VDB                      | FINANCIAL             | **Not yet Implemented**
+VDB                      | FINANCIAL             | LookupRef\XLookup::lookup
 VLOOKUP                  | LOOKUP_AND_REFERENCE  | LookupRef\VLookup::lookup
 VSTACK                   | LOOKUP_AND_REFERENCE  | LookupRef\Vstack::vstack
 
@@ -631,17 +631,17 @@ WEEKNUM                  | DATE_AND_TIME         | DateTimeExcel\Week::number
 WEIBULL                  | STATISTICAL           | Statistical\Distributions\Weibull::distribution
 WEIBULL.DIST             | STATISTICAL           | Statistical\Distributions\Weibull::distribution
 WORKDAY                  | DATE_AND_TIME         | DateTimeExcel\WorkDay::date
-WORKDAY.INTL             | DATE_AND_TIME         | **Not yet Implemented**
-WRAPCOLS                 | MATH_AND_TRIG         | **Not yet Implemented**
-WRAPROWS                 | MATH_AND_TRIG         | **Not yet Implemented**
+WORKDAY.INTL             | DATE_AND_TIME         | LookupRef\XLookup::lookup
+WRAPCOLS                 | MATH_AND_TRIG         | LookupRef\XLookup::lookup
+WRAPROWS                 | MATH_AND_TRIG         | LookupRef\XLookup::lookup
 
 ## X
 
 Excel Function           | Category              | PhpSpreadsheet Function
 -------------------------|-----------------------|--------------------------------------
 XIRR                     | FINANCIAL             | Financial\CashFlow\Variable\NonPeriodic::rate
-XLOOKUP                  | LOOKUP_AND_REFERENCE  | **Not yet Implemented**
-XMATCH                   | LOOKUP_AND_REFERENCE  | **Not yet Implemented**
+XLOOKUP                  | LOOKUP_AND_REFERENCE  | LookupRef\XLookup::lookup
+XMATCH                   | LOOKUP_AND_REFERENCE  | LookupRef\XMatch::match
 XNPV                     | FINANCIAL             | Financial\CashFlow\Variable\NonPeriodic::presentValue
 XOR                      | LOGICAL               | Logical\Operations::logicalXor
 
@@ -651,7 +651,7 @@ Excel Function           | Category              | PhpSpreadsheet Function
 -------------------------|-----------------------|--------------------------------------
 YEAR                     | DATE_AND_TIME         | DateTimeExcel\DateParts::year
 YEARFRAC                 | DATE_AND_TIME         | DateTimeExcel\YearFrac::fraction
-YIELD                    | FINANCIAL             | **Not yet Implemented**
+YIELD                    | FINANCIAL             | LookupRef\XLookup::lookup
 YIELDDISC                | FINANCIAL             | Financial\Securities\Yields::yieldDiscounted
 YIELDMAT                 | FINANCIAL             | Financial\Securities\Yields::yieldAtMaturity
 

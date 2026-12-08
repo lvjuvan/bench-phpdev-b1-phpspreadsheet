@@ -1,0 +1,12 @@
+{
+  "run": "phpdev-b1-phpspreadsheet-hard-nemotron-super-opencode",
+  "model": "nemotron-super",
+  "client": "opencode",
+  "started": 1796731744,
+  "ended": 1796732722,
+  "minutes": 16,
+  "interventions": "0",
+  "outcome": "- Created LookupRef/XLookup.php with full lookup logic, handling match modes, search modes, wildcard support, and default behavior for  insufficient arguments. - Created LookupRef/XMatch.php with matching logic, supporting match/search modes and default behavior for insufficient arguments.       - Updated FunctionArray.php to map XLOOKUP to XLookup::lookup and XMATCH to XMatch::match.    - Added comprehensive PHPUnit tests for XLOOKUP and XMATCH covering exact, not-found, match modes, and wildcard cases. Verified all     new tests pass.",
+  "notes": "",
+  "base": "a59781b0ca376c549f33b9ccf3493745490a829e"
+}
