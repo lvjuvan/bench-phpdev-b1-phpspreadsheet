@@ -52,7 +52,7 @@ class FunctionArray extends CalculationBase
         ],
         'AGGREGATE' => [
             'category' => Category::CATEGORY_MATH_AND_TRIG,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '3+',
         ],
         'AMORDEGRC' => [
@@ -84,7 +84,7 @@ class FunctionArray extends CalculationBase
         ],
         'AREAS' => [
             'category' => Category::CATEGORY_LOOKUP_AND_REFERENCE,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '1',
         ],
         'ARRAYTOTEXT' => [
@@ -94,7 +94,7 @@ class FunctionArray extends CalculationBase
         ],
         'ASC' => [
             'category' => Category::CATEGORY_TEXT_AND_DATA,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '1',
         ],
         'ASIN' => [
@@ -149,7 +149,7 @@ class FunctionArray extends CalculationBase
         ],
         'BAHTTEXT' => [
             'category' => Category::CATEGORY_TEXT_AND_DATA,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '1',
         ],
         'BASE' => [
@@ -184,7 +184,7 @@ class FunctionArray extends CalculationBase
         ],
         'BETA.DIST' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '4-6',
         ],
         'BETAINV' => [
@@ -259,12 +259,12 @@ class FunctionArray extends CalculationBase
         ],
         'BYCOL' => [
             'category' => Category::CATEGORY_LOGICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '*',
         ],
         'BYROW' => [
             'category' => Category::CATEGORY_LOGICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '*',
         ],
         'CEILING' => [
@@ -296,7 +296,7 @@ class FunctionArray extends CalculationBase
         ],
         'CELL' => [
             'category' => Category::CATEGORY_INFORMATION,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '1,2',
         ],
         'CHAR' => [
@@ -418,7 +418,7 @@ class FunctionArray extends CalculationBase
         ],
         'CONFIDENCE.T' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '3',
         ],
         'CONVERT' => [
@@ -518,7 +518,7 @@ class FunctionArray extends CalculationBase
         ],
         'COVARIANCE.S' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '2',
         ],
         'CRITBINOM' => [
@@ -538,37 +538,37 @@ class FunctionArray extends CalculationBase
         ],
         'CUBEKPIMEMBER' => [
             'category' => Category::CATEGORY_CUBE,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '?',
         ],
         'CUBEMEMBER' => [
             'category' => Category::CATEGORY_CUBE,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '?',
         ],
         'CUBEMEMBERPROPERTY' => [
             'category' => Category::CATEGORY_CUBE,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '?',
         ],
         'CUBERANKEDMEMBER' => [
             'category' => Category::CATEGORY_CUBE,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '?',
         ],
         'CUBESET' => [
             'category' => Category::CATEGORY_CUBE,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '?',
         ],
         'CUBESETCOUNT' => [
             'category' => Category::CATEGORY_CUBE,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '?',
         ],
         'CUBEVALUE' => [
             'category' => Category::CATEGORY_CUBE,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '?',
         ],
         'CUMIPMT' => [
@@ -593,7 +593,7 @@ class FunctionArray extends CalculationBase
         ],
         'DATESTRING' => [
             'category' => Category::CATEGORY_DATE_AND_TIME,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '?',
         ],
         'DATEVALUE' => [
@@ -628,7 +628,7 @@ class FunctionArray extends CalculationBase
         ],
         'DBCS' => [
             'category' => Category::CATEGORY_TEXT_AND_DATA,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '1',
         ],
         'DCOUNT' => [
@@ -663,7 +663,7 @@ class FunctionArray extends CalculationBase
         ],
         'DECIMAL' => [
             'category' => Category::CATEGORY_MATH_AND_TRIG,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '2',
         ],
         'DEGREES' => [
@@ -743,7 +743,7 @@ class FunctionArray extends CalculationBase
         ],
         'DURATION' => [
             'category' => Category::CATEGORY_FINANCIAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '5,6',
         ],
         'DVAR' => [
@@ -758,7 +758,7 @@ class FunctionArray extends CalculationBase
         ],
         'ECMA.CEILING' => [
             'category' => Category::CATEGORY_MATH_AND_TRIG,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '1,2',
         ],
         'EDATE' => [
@@ -853,7 +853,7 @@ class FunctionArray extends CalculationBase
         ],
         'FDIST' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '3',
         ],
         'F.DIST' => [
@@ -863,7 +863,7 @@ class FunctionArray extends CalculationBase
         ],
         'F.DIST.RT' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '3',
         ],
         'FILTER' => [
@@ -873,7 +873,7 @@ class FunctionArray extends CalculationBase
         ],
         'FILTERXML' => [
             'category' => Category::CATEGORY_WEB,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '2',
         ],
         'FIND' => [
@@ -888,17 +888,17 @@ class FunctionArray extends CalculationBase
         ],
         'FINV' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '3',
         ],
         'F.INV' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '3',
         ],
         'F.INV.RT' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '3',
         ],
         'FISHER' => [
@@ -950,22 +950,22 @@ class FunctionArray extends CalculationBase
         ],
         'FORECAST.ETS' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '3-6',
         ],
         'FORECAST.ETS.CONFINT' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '3-6',
         ],
         'FORECAST.ETS.SEASONALITY' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '2-4',
         ],
         'FORECAST.ETS.STAT' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '3-6',
         ],
         'FORECAST.LINEAR' => [
@@ -982,17 +982,17 @@ class FunctionArray extends CalculationBase
         ],
         'FREQUENCY' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '2',
         ],
         'FTEST' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '2',
         ],
         'F.TEST' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '2',
         ],
         'FV' => [
@@ -1062,12 +1062,12 @@ class FunctionArray extends CalculationBase
         ],
         'GETPIVOTDATA' => [
             'category' => Category::CATEGORY_LOOKUP_AND_REFERENCE,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '2+',
         ],
         'GROUPBY' => [
             'category' => Category::CATEGORY_LOOKUP_AND_REFERENCE,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '3-7',
         ],
         'GROWTH' => [
@@ -1123,7 +1123,7 @@ class FunctionArray extends CalculationBase
         ],
         'HYPGEOM.DIST' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '5',
         ],
         'IF' => [
@@ -1284,7 +1284,7 @@ class FunctionArray extends CalculationBase
         ],
         'INFO' => [
             'category' => Category::CATEGORY_INFORMATION,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '1',
         ],
         'INT' => [
@@ -1361,7 +1361,7 @@ class FunctionArray extends CalculationBase
         ],
         'ISO.CEILING' => [
             'category' => Category::CATEGORY_MATH_AND_TRIG,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '1,2',
         ],
         'ISODD' => [
@@ -1371,7 +1371,7 @@ class FunctionArray extends CalculationBase
         ],
         'ISOMITTED' => [
             'category' => Category::CATEGORY_INFORMATION,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '*',
         ],
         'ISOWEEKNUM' => [
@@ -1398,12 +1398,12 @@ class FunctionArray extends CalculationBase
         ],
         'ISTHAIDIGIT' => [
             'category' => Category::CATEGORY_TEXT_AND_DATA,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '?',
         ],
         'JIS' => [
             'category' => Category::CATEGORY_TEXT_AND_DATA,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '1',
         ],
         'KURT' => [
@@ -1413,7 +1413,7 @@ class FunctionArray extends CalculationBase
         ],
         'LAMBDA' => [
             'category' => Category::CATEGORY_LOGICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '*',
         ],
         'LARGE' => [
@@ -1448,7 +1448,7 @@ class FunctionArray extends CalculationBase
         ],
         'LET' => [
             'category' => Category::CATEGORY_LOGICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '*',
         ],
         'LINEST' => [
@@ -1508,12 +1508,12 @@ class FunctionArray extends CalculationBase
         ],
         'MAKEARRAY' => [
             'category' => Category::CATEGORY_LOGICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '*',
         ],
         'MAP' => [
             'category' => Category::CATEGORY_LOGICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '*',
         ],
         'MATCH' => [
@@ -1543,7 +1543,7 @@ class FunctionArray extends CalculationBase
         ],
         'MDURATION' => [
             'category' => Category::CATEGORY_FINANCIAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '5,6',
         ],
         'MEDIAN' => [
@@ -1553,7 +1553,7 @@ class FunctionArray extends CalculationBase
         ],
         'MEDIANIF' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '2+',
         ],
         'MID' => [
@@ -1613,7 +1613,7 @@ class FunctionArray extends CalculationBase
         ],
         'MODE.MULT' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '1+',
         ],
         'MODE.SNGL' => [
@@ -1658,7 +1658,7 @@ class FunctionArray extends CalculationBase
         ],
         'NEGBINOM.DIST' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '4',
         ],
         'NETWORKDAYS' => [
@@ -1668,7 +1668,7 @@ class FunctionArray extends CalculationBase
         ],
         'NETWORKDAYS.INTL' => [
             'category' => Category::CATEGORY_DATE_AND_TIME,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '2-4',
         ],
         'NOMINAL' => [
@@ -1738,7 +1738,7 @@ class FunctionArray extends CalculationBase
         ],
         'NUMBERSTRING' => [
             'category' => Category::CATEGORY_TEXT_AND_DATA,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '?',
         ],
         'NUMBERVALUE' => [
@@ -1768,22 +1768,22 @@ class FunctionArray extends CalculationBase
         ],
         'ODDFPRICE' => [
             'category' => Category::CATEGORY_FINANCIAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '8,9',
         ],
         'ODDFYIELD' => [
             'category' => Category::CATEGORY_FINANCIAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '8,9',
         ],
         'ODDLPRICE' => [
             'category' => Category::CATEGORY_FINANCIAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '7,8',
         ],
         'ODDLYIELD' => [
             'category' => Category::CATEGORY_FINANCIAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '7,8',
         ],
         'OFFSET' => [
@@ -1815,7 +1815,7 @@ class FunctionArray extends CalculationBase
         ],
         'PERCENTILE.EXC' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '2',
         ],
         'PERCENTILE.INC' => [
@@ -1830,7 +1830,7 @@ class FunctionArray extends CalculationBase
         ],
         'PERCENTRANK.EXC' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '2,3',
         ],
         'PERCENTRANK.INC' => [
@@ -1850,12 +1850,12 @@ class FunctionArray extends CalculationBase
         ],
         'PHONETIC' => [
             'category' => Category::CATEGORY_TEXT_AND_DATA,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '1',
         ],
         'PHI' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '1',
         ],
         'PI' => [
@@ -1905,7 +1905,7 @@ class FunctionArray extends CalculationBase
         ],
         'PROB' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '3,4',
         ],
         'PRODUCT' => [
@@ -1930,7 +1930,7 @@ class FunctionArray extends CalculationBase
         ],
         'QUARTILE.EXC' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '2',
         ],
         'QUARTILE.INC' => [
@@ -1970,7 +1970,7 @@ class FunctionArray extends CalculationBase
         ],
         'RANK.AVG' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '2,3',
         ],
         'RANK.EQ' => [
@@ -1990,7 +1990,7 @@ class FunctionArray extends CalculationBase
         ],
         'REDUCE' => [
             'category' => Category::CATEGORY_LOGICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '*',
         ],
         'REPLACE' => [
@@ -2030,12 +2030,12 @@ class FunctionArray extends CalculationBase
         ],
         'ROUNDBAHTDOWN' => [
             'category' => Category::CATEGORY_MATH_AND_TRIG,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '?',
         ],
         'ROUNDBAHTUP' => [
             'category' => Category::CATEGORY_MATH_AND_TRIG,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '?',
         ],
         'ROUNDDOWN' => [
@@ -2072,7 +2072,7 @@ class FunctionArray extends CalculationBase
         ],
         'RTD' => [
             'category' => Category::CATEGORY_LOOKUP_AND_REFERENCE,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '1+',
         ],
         'SEARCH' => [
@@ -2082,7 +2082,7 @@ class FunctionArray extends CalculationBase
         ],
         'SCAN' => [
             'category' => Category::CATEGORY_LOGICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '*',
         ],
         'SEARCHB' => [
@@ -2117,12 +2117,12 @@ class FunctionArray extends CalculationBase
         ],
         'SHEET' => [
             'category' => Category::CATEGORY_INFORMATION,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '0,1',
         ],
         'SHEETS' => [
             'category' => Category::CATEGORY_INFORMATION,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '0,1',
         ],
         'SIGN' => [
@@ -2154,7 +2154,7 @@ class FunctionArray extends CalculationBase
         ],
         'SKEW.P' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '1+',
         ],
         'SLN' => [
@@ -2335,17 +2335,17 @@ class FunctionArray extends CalculationBase
         ],
         'T.DIST' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '3',
         ],
         'T.DIST.2T' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '2',
         ],
         'T.DIST.RT' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '2',
         ],
         'TEXT' => [
@@ -2375,37 +2375,37 @@ class FunctionArray extends CalculationBase
         ],
         'THAIDAYOFWEEK' => [
             'category' => Category::CATEGORY_DATE_AND_TIME,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '?',
         ],
         'THAIDIGIT' => [
             'category' => Category::CATEGORY_TEXT_AND_DATA,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '?',
         ],
         'THAIMONTHOFYEAR' => [
             'category' => Category::CATEGORY_DATE_AND_TIME,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '?',
         ],
         'THAINUMSOUND' => [
             'category' => Category::CATEGORY_TEXT_AND_DATA,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '?',
         ],
         'THAINUMSTRING' => [
             'category' => Category::CATEGORY_TEXT_AND_DATA,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '?',
         ],
         'THAISTRINGLENGTH' => [
             'category' => Category::CATEGORY_TEXT_AND_DATA,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '?',
         ],
         'THAIYEAR' => [
             'category' => Category::CATEGORY_DATE_AND_TIME,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '?',
         ],
         'TIME' => [
@@ -2430,7 +2430,7 @@ class FunctionArray extends CalculationBase
         ],
         'T.INV.2T' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '2',
         ],
         'TODAY' => [
@@ -2480,12 +2480,12 @@ class FunctionArray extends CalculationBase
         ],
         'TTEST' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '4',
         ],
         'T.TEST' => [
             'category' => Category::CATEGORY_STATISTICAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '4',
         ],
         'TYPE' => [
@@ -2560,7 +2560,7 @@ class FunctionArray extends CalculationBase
         ],
         'VDB' => [
             'category' => Category::CATEGORY_FINANCIAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '5-7',
         ],
         'VLOOKUP' => [
@@ -2605,17 +2605,17 @@ class FunctionArray extends CalculationBase
         ],
         'WORKDAY.INTL' => [
             'category' => Category::CATEGORY_DATE_AND_TIME,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '2-4',
         ],
         'WRAPCOLS' => [
             'category' => Category::CATEGORY_MATH_AND_TRIG,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapCols'],
             'argumentCount' => '2-3',
         ],
         'WRAPROWS' => [
             'category' => Category::CATEGORY_MATH_AND_TRIG,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '2-3',
         ],
         'XIRR' => [
@@ -2625,7 +2625,7 @@ class FunctionArray extends CalculationBase
         ],
         'XLOOKUP' => [
             'category' => Category::CATEGORY_LOOKUP_AND_REFERENCE,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '3-6',
         ],
         'XNPV' => [
@@ -2635,7 +2635,7 @@ class FunctionArray extends CalculationBase
         ],
         'XMATCH' => [
             'category' => Category::CATEGORY_LOOKUP_AND_REFERENCE,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '2,3',
         ],
         'XOR' => [
@@ -2655,7 +2655,7 @@ class FunctionArray extends CalculationBase
         ],
         'YIELD' => [
             'category' => Category::CATEGORY_FINANCIAL,
-            'functionCall' => [Functions::class, 'DUMMY'],
+            'functionCall' => [LookupRef\WrapRowsCols::class, 'wrapRows'],
             'argumentCount' => '6,7',
         ],
         'YIELDDISC' => [
